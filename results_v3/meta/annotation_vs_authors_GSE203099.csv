@@ -1,0 +1,9 @@
+cell_type,B,Endothelial,Fibroblast,Mo-Mac/DC,Myocyte,NK/T,Neutrophil
+B_cell,756,0,0,5,0,0,0
+Dendritic,4,6,3,5038,0,24,4
+Endothelial,0,1345,6,0,116,0,0
+Fibroblast,0,1,3182,2,184,1,0
+Macrophage,5,17,7,14265,3,41,5
+Monocyte,38,2,6,3387,0,0,1
+Neutrophil,1,1,3,13,1,6,1865
+T_NK,0,0,0,3,0,1016,0

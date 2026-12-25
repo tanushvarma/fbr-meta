@@ -1,0 +1,33 @@
+section,item,label_scenario,value
+scenario_annotation,as_deposited,as_deposited,"Primary Label Scenario: labels as deposited on GEO. Only a depositor record changes the primary scenario (ADR-0010); the Provenance Audit annotates, never selects (ADR-0012)."
+scenario_annotation,cd45_rotated,cd45_rotated,Sensitivity: relabels CD45_young and CD45_old by the inverse audit rotation; not supported or selected by the Provenance Audit.
+scenario_annotation,sorted_rotated,sorted_rotated,"Sensitivity: relabels Macrophage_sorted by the audit rotation; requires an error already present in the 2019 GSE138027 deposit, which is cell-for-cell identical to Macrophage_sorted under the deposited labels."
+cross_deposit_identity,outcome,scenario_independent,diagonal_identical
+cross_deposit_identity,ECM:GSE138027:1~GSM5350814,scenario_independent,True
+cross_deposit_identity,Saline:GSE138027:2~GSM5350816,scenario_independent,True
+cross_deposit_identity,PCL:GSE138027:3~GSM5350815,scenario_independent,True
+age_audit,GSM5350798 CD45e_old_1wk_ECM (GEO age 104 wk),scenario_independent,matches_both
+age_audit,GSM5350799 CD45e_old_1wk_PCL (GEO age 104 wk),scenario_independent,matches_both
+age_audit,GSM5350800 CD45e_old_1wk_Saline (GEO age 104 wk),scenario_independent,matches_both
+age_audit,GSM5350801 CD45e_old_1wk_Naive (GEO age 104 wk),scenario_independent,matches_both
+age_audit,GSM5350802 CD45e_young_1wk_ECM (GEO age 6wk),scenario_independent,matches_table5_only
+age_audit,GSM5350803 CD45e_young_1wk_PCL (GEO age 6wk),scenario_independent,matches_both
+age_audit,GSM5350804 CD45e_young_1wk_Saline (GEO age 6wk),scenario_independent,matches_table5_only
+age_audit,GSM5350805 CD45e_young_1wk_Naive (GEO age 6wk),scenario_independent,matches_both
+age_audit_table2_vs_table5,ECM,scenario_independent,reversed
+age_audit_table2_vs_table5,PCL,scenario_independent,reversed
+age_audit_table2_vs_table5,Saline,scenario_independent,partially_reversed
+age_audit_table2_vs_table5,Naive,scenario_independent,partially_reversed
+age_audit_table2_vs_table5,overall,scenario_independent,partial_reversal
+naive_anchor_primary,CD45_young,scenario_independent,closest=PCL; matches_expectation=False; n_gated=2617; low_power=False
+naive_anchor_primary,CD45_old,scenario_independent,closest=Saline; matches_expectation=True; n_gated=1309; low_power=False
+naive_anchor_diagnostic,Fibroblast_sorted,scenario_independent,closest=ECM; matches_expectation=False; n_gated=1576; low_power=False
+naive_anchor_diagnostic,Fibroblast_sorted_6wk,scenario_independent,closest=Saline; matches_expectation=True; n_gated=1858; low_power=False
+injection_audit_subset_centred,CD45_young,scenario_independent,"rank1: ECM->Naive, PCL->Saline, Saline->PCL"
+injection_audit_subset_centred,CD45_young identity rank,scenario_independent,22 of 24
+injection_audit_subset_centred,CD45_old,scenario_independent,"rank1: ECM->Naive, PCL->Saline, Saline->PCL"
+injection_audit_subset_centred,CD45_old identity rank,scenario_independent,19 of 24
+young_old_permutation_audit,rank1,scenario_independent,"ECM->PCL, PCL->ECM, Saline->Saline, Naive->Naive"
+young_old_permutation_audit,identity rank,scenario_independent,9 of 24
+checks,existing_six_permutation_audit_reproduced,scenario_independent,True
+checks,inputs_pinned,scenario_independent,True

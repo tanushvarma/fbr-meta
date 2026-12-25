@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "fbr-meta: within-study single-cell reanalysis of the foreign body response"
+authors:
+  - family-names: Varma
+    given-names: Tanush
+version: 1.0.0
+license: MIT
+date-released: 2026-12-25
+repository-code: "https://github.com/tanushvarma/fbr-meta"

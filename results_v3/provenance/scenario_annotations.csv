@@ -1,0 +1,4 @@
+label_scenario,is_primary,gse138027_outcome,provenance_note
+as_deposited,True,diagonal_identical,"Primary Label Scenario: labels as deposited on GEO. Only a depositor record changes the primary scenario (ADR-0010); the Provenance Audit annotates, never selects (ADR-0012)."
+cd45_rotated,False,diagonal_identical,Sensitivity: relabels CD45_young and CD45_old by the inverse audit rotation; not supported or selected by the Provenance Audit.
+sorted_rotated,False,diagonal_identical,"Sensitivity: relabels Macrophage_sorted by the audit rotation; requires an error already present in the 2019 GSE138027 deposit, which is cell-for-cell identical to Macrophage_sorted under the deposited labels."

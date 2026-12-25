@@ -1,0 +1,13 @@
+role,library_set,condition,rmsd_log_cpm,centred_pearson,n_genes_available,n_shared_genes,rank,closest,tie,expectation,matches_expectation,centred_rank,naive_gsm,n_cells_pre_qc,n_cells_post_qc,n_gated,low_power
+primary,CD45_young,PCL,0.6255777043549245,0.1724163868616054,15124,9269,1,PCL,False,Saline,False,1,GSM5350805,4409,4165,2617,False
+primary,CD45_young,Saline,0.7556133153051994,0.03357102253875921,15124,9269,2,PCL,False,Saline,False,2,GSM5350805,4409,4165,2617,False
+primary,CD45_young,ECM,1.320649816394069,-0.6925326960789735,15124,9269,3,PCL,False,Saline,False,3,GSM5350805,4409,4165,2617,False
+primary,CD45_old,Saline,0.6500610609293189,0.10940519096605615,15577,8910,1,Saline,False,Saline,True,1,GSM5350801,4272,4131,1309,False
+primary,CD45_old,PCL,0.6612411377009275,-0.1030343681848593,15577,8910,2,Saline,False,Saline,True,2,GSM5350801,4272,4131,1309,False
+primary,CD45_old,ECM,1.1620083559830199,-0.5526280637865976,15577,8910,3,Saline,False,Saline,True,3,GSM5350801,4272,4131,1309,False
+diagnostic,Fibroblast_sorted,ECM,0.42759874010375015,-0.29642362127745947,16313,15851,1,ECM,False,Saline,False,3,GSM5350809,1747,1737,1576,False
+diagnostic,Fibroblast_sorted,PCL,0.502329142019277,-0.18130668089412888,16313,15851,2,ECM,False,Saline,False,2,GSM5350809,1747,1737,1576,False
+diagnostic,Fibroblast_sorted,Saline,0.5908880507814835,-0.1619796449470313,16313,15851,3,ECM,False,Saline,False,1,GSM5350809,1747,1737,1576,False
+diagnostic,Fibroblast_sorted_6wk,Saline,0.4357108346383178,0.07488216117562334,16145,15595,1,Saline,False,Saline,True,1,GSM5350813,2077,2077,1858,False
+diagnostic,Fibroblast_sorted_6wk,ECM,0.5441252933909575,-0.4158992256196478,16145,15595,2,Saline,False,Saline,True,2,GSM5350813,2077,2077,1858,False
+diagnostic,Fibroblast_sorted_6wk,PCL,0.6712623106581768,-0.6488467359489126,16145,15595,3,Saline,False,Saline,True,3,GSM5350813,2077,2077,1858,False

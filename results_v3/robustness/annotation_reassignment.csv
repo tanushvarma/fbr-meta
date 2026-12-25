@@ -1,0 +1,6 @@
+dataset,library,condition,n_cells,target_cell_type,n_target_reference,n_target_variant,n_moved_in,n_moved_out,moved_in_from,moved_out_to,variant,label_scenario
+Macrophage_sorted,GSM5350814,ECM,2274,Macrophage,2259,2259,0,0,,,no_s100a8a9_neutrophil,as_deposited
+Macrophage_sorted,GSM5350815,PCL,1749,Macrophage,1679,1679,0,0,,,no_s100a8a9_neutrophil,as_deposited
+Macrophage_sorted,GSM5350816,Saline,327,Macrophage,318,318,0,0,,,no_s100a8a9_neutrophil,as_deposited
+GSE227908,GSM7110608_C,Standard,13835,Macrophage,4601,4678,77,0,Neutrophil:77,,no_s100a8a9_neutrophil,as_deposited
+GSE227908,GSM7110610_M,MechStim,10954,Macrophage,4647,4748,101,0,Neutrophil:101,,no_s100a8a9_neutrophil,as_deposited

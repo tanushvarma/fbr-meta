@@ -1,0 +1,59 @@
+{
+  "run_id": "54dfe0b90735400bbd72c774d1335818",
+  "completed": true,
+  "started_at": "2026-12-25T10:11:00-08:00",
+  "finished_at": "2026-12-25T10:36:36-08:00",
+  "python": "3.11.18",
+  "packages": {
+    "scanpy": "1.11.5",
+    "anndata": "0.12.19",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "pydeseq2": "0.5.4",
+    "decoupler": "1.9.2"
+  },
+  "git_commit": "6ca0caf9412ebdb8a234930c2d965395b1099594",
+  "git_dirty": false,
+  "with_decoupler": true,
+  "numba_cache": {
+    "private": true,
+    "replaced_inherited_cache_dir": false
+  },
+  "wilcoxon_self_check": {
+    "passed": true,
+    "cases": [
+      "float32/dense",
+      "float32/csr",
+      "float64/dense",
+      "float64/csr"
+    ],
+    "n_cells": 110,
+    "n_genes": 41,
+    "rtol_scores": 1e-05,
+    "rtol_pvals": 1e-07
+  },
+  "config_sha256": "082080397d192eba1ea7e01f68ec66140295aa40148e0280298c1bd770d7117c",
+  "input_sha256": {
+    "hallmark_gmt": "4803c09aae50bbd96d53fc681bd5545a4c89278993c15145dd7b7c994f893516",
+    "hcop_mouse": "0cfb78e4eb273751e0557e8230445a60e844bfaf958e32740d4a266fb41cdb35",
+    "GSE175889/GSM5350806_Fibroblast_young_1wk_ECM_counts.csv.gz": "0cce0bc16626f439ce1ca72d830e8acf852a65d9ce9435f9aff4cc5a0cc8b79e",
+    "GSE175889/GSM5350807_Fibroblast_young_1wk_PCL_counts.csv.gz": "7ea136208965eb4f646ff6dff35006ceffd7e2f0bd811411686138c2ef25cbd3",
+    "GSE175889/GSM5350808_Fibroblast_young_1wk_Saline_counts.csv.gz": "968ed2e0074349d705721558d3305a477e4ac6677b9de4b5149bc0e3c88bbe99",
+    "GSE175889/GSM5350814_Macrophage_young_1wk_ECM_counts.csv.gz": "5abacf4494f8268ca0339d1a4d836984fd98c777e3d8755a05517a57a044628e",
+    "GSE175889/GSM5350815_Macrophage_young_1wk_PCL_counts.csv.gz": "4d891c8cf9542574d2f3bb5e87bad904aa3445baf7432791188ccc06c84f7f07",
+    "GSE175889/GSM5350816_Macrophage_young_1wk_Saline_counts.csv.gz": "c05d498cff04ef89afbae18eb5e9b8864bd91ba5581b56b1697a6e114e4cbac2",
+    "GSE175889/GSM5350802_CD45e_young_1wk_ECM_counts.csv.gz": "cf2cf38d41d1cd4295b7492df868960977ec1b245f34de4e3187f98fa2039cba",
+    "GSE175889/GSM5350803_CD45e_young_1wk_PCL_counts.csv.gz": "872465ff32ee4d0b496a4381c317da504f3eda88698d719590bce58d1a1e7bbe",
+    "GSE175889/GSM5350804_CD45e_young_1wk_Saline_counts.csv.gz": "50c94c6492156f385b25da0b6ca835a98b97bcb0c9672e5d098b9c681bc9280d",
+    "GSE175889/GSM5350798_CD45e_old_1wk_ECM_counts.csv.gz": "3833cabe2c6332708fb103490e514d97633b1270813e204aa2b6a5edb773470e",
+    "GSE175889/GSM5350799_CD45e_old_1wk_PCL_counts.csv.gz": "74cb7f2c41fb215ee1682cee40a52f642596dbc2f45d9d6c8cd8a7e379e4e2c6",
+    "GSE175889/GSM5350800_CD45e_old_1wk_Saline_counts.csv.gz": "b3645f466cb2dd4fd6ba3a0358fe77ee715d4dd17d1385ca804e3852516e8a7f",
+    "GSE175889/GSM5350810_Fibroblast_young_6wk_ECM_counts.csv.gz": "66786f240281622499ce554c255d0ff0943a172b0ac5090e1ad8c8a72305efa3",
+    "GSE175889/GSM5350811_Fibroblast_young_6wk_PCL_counts.csv.gz": "90149b269f6c5148470b40987dd8b1f382dc9825a112966ba7c4c7c9518d129e",
+    "GSE175889/GSM5350812_Fibroblast_young_6wk_Saline_counts.csv.gz": "acb855473c42939b8139830fe53c842fa7e1e325398e569253904d1ffbe7333e",
+    "GSE203099/GSE203099_raw_counts.txt.gz": "0fa27407c7e6d0d976e53f220d39ec3f0c6093cd74d626ba5d97ded6b57dbfcf",
+    "GSE203099/GSE203099_meta_data.txt.gz": "93a7925ccbf74566576ee722c3265fb549224fbd5ba6aacf1af7d088d7ff7392",
+    "GSE227908/GSE227908_RAW.tar": "6a73d0bfead617703168da76fb46e26de75b2fb9d88f5b8cab5618158062432c"
+  }
+}

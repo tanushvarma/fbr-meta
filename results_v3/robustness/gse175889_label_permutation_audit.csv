@@ -1,0 +1,13 @@
+reference_set,target_set,mapping_ref_to_target,is_identity,mean_spearman_rho,min_spearman_rho,rank_in_target,label_scenario
+Macrophage_sorted,CD45_old,"ECM->PCL, PCL->Saline, Saline->ECM",False,0.2129,0.0061,1,scenario_independent
+Macrophage_sorted,CD45_old,"ECM->ECM, PCL->Saline, Saline->PCL",False,0.1914,0.0511,2,scenario_independent
+Macrophage_sorted,CD45_old,"ECM->Saline, PCL->PCL, Saline->ECM",False,0.0237,-0.0592,3,scenario_independent
+Macrophage_sorted,CD45_old,"ECM->Saline, PCL->ECM, Saline->PCL",False,-0.0936,-0.2919,4,scenario_independent
+Macrophage_sorted,CD45_old,"ECM->ECM, PCL->PCL, Saline->Saline",True,-0.108,-0.3255,5,scenario_independent
+Macrophage_sorted,CD45_old,"ECM->PCL, PCL->ECM, Saline->Saline",False,-0.2038,-0.3255,6,scenario_independent
+Macrophage_sorted,CD45_young,"ECM->PCL, PCL->Saline, Saline->ECM",False,0.2964,0.2251,1,scenario_independent
+Macrophage_sorted,CD45_young,"ECM->ECM, PCL->Saline, Saline->PCL",False,0.0782,-0.1149,2,scenario_independent
+Macrophage_sorted,CD45_young,"ECM->Saline, PCL->PCL, Saline->ECM",False,0.0503,-0.1199,3,scenario_independent
+Macrophage_sorted,CD45_young,"ECM->Saline, PCL->ECM, Saline->PCL",False,-0.0867,-0.2164,4,scenario_independent
+Macrophage_sorted,CD45_young,"ECM->PCL, PCL->ECM, Saline->Saline",False,-0.1103,-0.3395,5,scenario_independent
+Macrophage_sorted,CD45_young,"ECM->ECM, PCL->PCL, Saline->Saline",True,-0.1914,-0.3395,6,scenario_independent

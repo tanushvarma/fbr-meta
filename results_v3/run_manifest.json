@@ -1,0 +1,491 @@
+{
+  "run_id": "54dfe0b90735400bbd72c774d1335818",
+  "files": [
+    {
+      "root": "results",
+      "path": "DE_all_genes_all_datasets.csv",
+      "sha256": "2c61496661a0b901dc81a475324a13a30f867c304edceac00ff615c472203755",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "DE_fibroblast_6wk_all_genes.csv",
+      "sha256": "7ea84893ec3eba9e3ed1d620200561e502ec5f7b98a37fdb9983b27bf0569950",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "annotation_CD45_old.csv",
+      "sha256": "39aacfc2ce62444f18331a72385cd13e5fcf33f29b0517c7cd8d4078ed37e0c8",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "annotation_CD45_young.csv",
+      "sha256": "37cf83833233420cea055648d23d2c5d3212ff57b07405c1e68c45cc1ba5f41c",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "annotation_Fibroblast_sorted.csv",
+      "sha256": "b5105e3e5c9fe09721cb79e3c0c8df0b2f8c7aed3174f02d4292a3afb43bdf91",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "annotation_Fibroblast_sorted_6wk.csv",
+      "sha256": "e8c91339ea6d7dc431a717f6f5873e9ce6d5ea0be27acb1ae41f9da6e72624f7",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "annotation_Macrophage_sorted.csv",
+      "sha256": "5a78a317fe98e0aaa97adb869bf2821c1e501b00717a6d80e67d4587da3d0f45",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "cell_counts_by_type_and_condition.csv",
+      "sha256": "303adf0a674dbf9378fffeac392056ecd0cbc3828feb46f6f413eb951bbd1eb3",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "cell_proportions_by_condition.csv",
+      "sha256": "56c866820e555a871b72f03b1eaf03b10c5added608a560c7bb4cd4a10069bd1",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "fibroblast_1wk_vs_6wk.csv",
+      "sha256": "9dfce183dd9e81d00a61328439f987027198cf626a07edbe15dbe3fd4f674b41",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "figures/figure1_material_programs.pdf",
+      "sha256": "094056cacb782b717996e1c762d63cac7ba6ca4cf3305905efef728648948245",
+      "producer": "make_figures"
+    },
+    {
+      "root": "results",
+      "path": "figures/figure1_material_programs.png",
+      "sha256": "e85e8dc8a309e7d271dcba54482e9bbe0a9365f4ba8e856c3dc7fc748dccc80d",
+      "producer": "make_figures"
+    },
+    {
+      "root": "results",
+      "path": "figures/figure2_severity_axis.pdf",
+      "sha256": "82af1df1594cf86e48062083b0baa1bc1a7b408f0c1c7854ce609ba34dbeb70f",
+      "producer": "make_figures"
+    },
+    {
+      "root": "results",
+      "path": "figures/figure2_severity_axis.png",
+      "sha256": "8c729e6ffb01ec10b0a166d357bd182f8faf3815b2d43c76517ec4603891551b",
+      "producer": "make_figures"
+    },
+    {
+      "root": "results",
+      "path": "figures/figure3_fibroblast_persistence.pdf",
+      "sha256": "f9cfb0ea3f799e0411ba2c9688b4a741126f8644a2dd3db3f3bf70a9bd4785f2",
+      "producer": "make_figures"
+    },
+    {
+      "root": "results",
+      "path": "figures/figure3_fibroblast_persistence.png",
+      "sha256": "e7205eb0c14195b90cb543d5f4ff93a825a823985d8c1a89b8398bc95028e031",
+      "producer": "make_figures"
+    },
+    {
+      "root": "results",
+      "path": "figures/figure_s1_library_discordance.pdf",
+      "sha256": "1aabca28a760aa97f2a4854f1eebf4f760e1530c6d59dcfdf1198d333b39812e",
+      "producer": "make_figures"
+    },
+    {
+      "root": "results",
+      "path": "figures/figure_s1_library_discordance.png",
+      "sha256": "1f0542aa9fb3f0e1defea2a519ce868664d939008a881a42c210bf6ef1089af9",
+      "producer": "make_figures"
+    },
+    {
+      "root": "results",
+      "path": "figures/figure_s2_label_scenarios.pdf",
+      "sha256": "8940ea0884e162edee1132491f7c0c1fe70ff1f0b6840013ed5fee819cf5ec03",
+      "producer": "make_figures"
+    },
+    {
+      "root": "results",
+      "path": "figures/figure_s2_label_scenarios.png",
+      "sha256": "305ccea2c436af3f089cf78e1f4257bae74d30e16f6c441b03a87c13e162428a",
+      "producer": "make_figures"
+    },
+    {
+      "root": "results",
+      "path": "figures/legends.md",
+      "sha256": "1803c57075021351cda0e67885685ccc64ad5bd96e3e92ae31f749a6f97ee0ac",
+      "producer": "make_figures"
+    },
+    {
+      "root": "results",
+      "path": "hallmark_mouse_coverage.csv",
+      "sha256": "d67ce4c0a7137ec4e55f21915b305963acb61719e5a07311f7be0f1d9a7fb454",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "implant_vs_saline_macrophage.csv",
+      "sha256": "edbace8a439ca73db265e8d8bd38e7a441f8b922680c557539c0a2407eb40ae5",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "meta/DE_GSE227908.csv",
+      "sha256": "201580810c6753bc62954291d3839b10f739811d97c8ca0599c373931651d4b9",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "meta/DE_GSE227908_4wk.csv",
+      "sha256": "4e66dd9233a18ec52b682f5d54b6020b21c4f0e918056dd1bec1445ec4f4a64c",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "meta/annotation_GSE203099.csv",
+      "sha256": "c44cbe912db900ae8f1a111aaa4a6992afa19a292b367d5bdddd3274fd3b9641",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "meta/annotation_GSE227908.csv",
+      "sha256": "65bb6d98294e99fb0c7df6a9db7bd12e76f1dcf5809cdbacb5508cdd3dc6c61c",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "meta/annotation_GSE227908_4wk.csv",
+      "sha256": "eaf01bf77b66469efd682816c6e60c8953e54c1025dc901f6e66ab63a54400d4",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "meta/annotation_vs_authors_GSE203099.csv",
+      "sha256": "acf01f4260e429d9db3f20c88692d88dd80019be83755ebd1cefc64d3b2f3c8a",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "meta/meta_all_contrasts_long.csv",
+      "sha256": "813a3b536f7b79eb27eaf7b2f858ebd886a1ec06b31c9660d97d1f3f21e5e8ad",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "meta/meta_severity_axis.csv",
+      "sha256": "89d15c922b236c869740761ad216a34fb6b984107ebe73d9d7c714eefde92505",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "numbers_for_manuscript.csv",
+      "sha256": "d0e44c3b5e3dbdf89cdaff59d67a0916bb8bdf11a9db81899cd63b971818cc1b",
+      "producer": "collect_numbers"
+    },
+    {
+      "root": "results",
+      "path": "pathway_enrichment_hallmark.csv",
+      "sha256": "4fa824d41f6fa47a7c809d60a4d1e1dd8f81c857bc5c665f3401476097ce6095",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "program_scores_by_condition.csv",
+      "sha256": "8fbd371a0ff3146330a0d6901a6abd8e30fc0ef76213a9756a3ab570e53fe2a9",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "provenance/age_audit.csv",
+      "sha256": "9f7ec74c05419da863ef732d051005c7baeb02ef814ba21b56691a6075f132da",
+      "producer": "provenance"
+    },
+    {
+      "root": "results",
+      "path": "provenance/cd45_young_old_permutation_audit.csv",
+      "sha256": "6aafb22d911481f289af40b2c95f8b403ff11d707aa9b4dbc0a020dc8a2bf892",
+      "producer": "provenance"
+    },
+    {
+      "root": "results",
+      "path": "provenance/gse138027_identity.csv",
+      "sha256": "b99f9258530ead5437dd7dd491f060b639213e146f4cd6dc19c4a1607bcd7b40",
+      "producer": "provenance"
+    },
+    {
+      "root": "results",
+      "path": "provenance/naive_anchor_audit.csv",
+      "sha256": "e1a96710aaf8e523873136b8d1fb319bd395f3fae2f495a6bacaa5b20ef3aad6",
+      "producer": "provenance"
+    },
+    {
+      "root": "results",
+      "path": "provenance/naive_injection_audit.csv",
+      "sha256": "32f921644eb2ea5730e0dae201aadbe928c24334737d2e4b1509cfe7baa9b449",
+      "producer": "provenance"
+    },
+    {
+      "root": "results",
+      "path": "provenance/provenance_summary.csv",
+      "sha256": "3a91f8093c67b282367e48fe47caee4dd87ff8a1531fb96d191cd13951f6b4ce",
+      "producer": "provenance"
+    },
+    {
+      "root": "results",
+      "path": "provenance/provenance_summary.json",
+      "sha256": "e5a32a492cc927b8214ba4698c36b9a8e763a3ded251c739e321ca8c81e0bf0b",
+      "producer": "provenance"
+    },
+    {
+      "root": "results",
+      "path": "provenance/scenario_annotations.csv",
+      "sha256": "48100a8d06d65b927b36c8e8ec948ea122b744e25a2146e04b72bc39cddf99aa",
+      "producer": "provenance"
+    },
+    {
+      "root": "results",
+      "path": "robustness/annotation_reassignment.csv",
+      "sha256": "d8697f5ac4c5bd68acb028d8fc31f9635a38f5d473edb92cb676a1b1c5d82ed3",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/annotation_sensitivity_per_gene.csv",
+      "sha256": "88337cdfa6f157f1784a998a7e5753bfc097ff38c2283f7e539244396cd67347",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/contaminant_source_fraction.csv",
+      "sha256": "3b006e7db41863c9a0f07830330b27c898013e9f7db544833e313ee7206c905e",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/contaminant_source_per_gene.csv",
+      "sha256": "614278f5f8bd57dd156046987b85dbb61984860c4e5068ef70533f9b90442cf9",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/contaminant_source_tipping.csv",
+      "sha256": "070718b6c2891c094ae27ffd36f193453bced39610521a34f2521fd2ad46a8a5",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/cross_study_pair_stats.csv",
+      "sha256": "bb14917228d19144bd4d8ad5cc9c652451ff453e42f79ffb8cdd73c2b2a9f260",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/doublet_removed_per_gene.csv",
+      "sha256": "9a1137a9140149943fd4f2bd3544dcc592f859baa6e33965a42f5bc137cde7bb",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/doublet_summary.csv",
+      "sha256": "1c1a8ce40ff11b6dba26ad66052c9fa907e3d3fb8d04195cc942c28b909e1d9a",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/downsampling_de_stability.csv",
+      "sha256": "f240c7b2cf76b38f51240e2be6761d3557116a08447b3141f293be5afe350348",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/downsampling_gene_stability.csv",
+      "sha256": "2d85dc76b0caa92a649e44cdc7bb04cdc6242bbd6c2a3405024adf256aaf8ec6",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/downsampling_overlap_stability.csv",
+      "sha256": "915ee104f488e87127237937365b8cf3778630fdc068493888871bc2fb8b10dc",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/fibroblast_collectri_mean_by_condition.csv",
+      "sha256": "86453f50b2a7e7f666c344ac44a0a748a184dd4241e635472e79f7d697619750",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/fibroblast_label_permutation_audit.csv",
+      "sha256": "10ce6b2fdcbcb4a0628d1a6110485822028268816fbebced5d5b7bcaa904eb47",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/fibroblast_noncycling_DE.csv",
+      "sha256": "3a1b7b47647167ec9d960ffbbf873d79bfadab34724290da426d66daa4ac4349",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/fibroblast_progeny_mean_by_condition.csv",
+      "sha256": "8fd49c22db9d28160a494efed2832b18e1a26921586e2d8956ad5105244d326f",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/gse175889_contrast_rotation_audit.csv",
+      "sha256": "f40f344e1f54a2e65078f22f73ad824f2e9a80a4c167f317fa29aaa31b93c668",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/gse175889_label_permutation_audit.csv",
+      "sha256": "f44487018a1d0579bcfa32235cd096582b0358a38f6d35f1ca87f2b173807a22",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/label_scenario_summary.csv",
+      "sha256": "608796aff7c4a92713a1fbf2fecb42b94bfb536946731c553ed75f30ea169037",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/macrophage_library_pair_rho.csv",
+      "sha256": "ad3d35c6137bf731f91a7c18f1cca8742489fb90bee9fb3e7f58e03cc39a1ef6",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/macrophage_severity_gene_support.csv",
+      "sha256": "d3075a4cdf4442f6c23be73f42b5e176051810f209108a5ab9f283a327fe18ea",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/monocyte_filter_independent_retention.csv",
+      "sha256": "9bf3375cb0c7d9accecef32335fe305f8eedacc9787ac870e0236352583012d0",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/monocyte_filter_retention.csv",
+      "sha256": "d216cb1c0ba8fc2853ea0a350d3e164f4bb3f44cdf500977b852f16a28f390f2",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/mural_reassignment.csv",
+      "sha256": "57795875cddde312c7f93805ca4f3e817f81a2ad5126d96b27bfeb5619597d38",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/pseudobulk_counts_macrophage_GSE175889.csv",
+      "sha256": "47782b4aed34ed65079ecaaf8bef66d75e245f924e921ea4a5bae55933c2eba2",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/pseudobulk_macrophage_GSE175889.csv",
+      "sha256": "3e62fbceead326c2347e5f02215b1d871fddfc0198d6cdb3c4f9ced95cf29687",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/pseudobulk_meta_macrophage_GSE175889.csv",
+      "sha256": "017261417455e691c0f5bb569d2ef9768daa914cac2585ed049560450f6a2a5f",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/sensitivity_monocyte_filtered_DE.csv",
+      "sha256": "606db007f0ed312a384ee358055e6d4421765b3d92854db25e478858b5f0978d",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/sensitivity_monocyte_filtered_independent_DE.csv",
+      "sha256": "18e48bb9dec8f57a5d60e8059cf30b2cc47db32718b6dc99dceca4b88e8229c4",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "robustness/severity_gene_support_GSE227908_4wk.csv",
+      "sha256": "936d9e231510137bcff9f63628be3964f1f607ce35e0f1b3ec413f9334e5022c",
+      "producer": "run_all"
+    },
+    {
+      "root": "results",
+      "path": "run_info.json",
+      "sha256": "fd6394c0f327bdc79f33b9be7198823551745f247df7180bdc10f9bfd9e66aac",
+      "producer": "run_all"
+    },
+    {
+      "root": "supplementary",
+      "path": "README.md",
+      "sha256": "fb491abd658be92ef4a8f4d55215b33589f68be327b03f7a5a78814b1a4a92c9",
+      "producer": "export_supplementary"
+    },
+    {
+      "root": "supplementary",
+      "path": "Table_S1_macrophage_severity_gene_support.csv",
+      "sha256": "05570c3af5e8cf8591e6f440febe3dcfc8749b11ab5dfb16c63dc6d21a31fcd6",
+      "producer": "export_supplementary"
+    },
+    {
+      "root": "supplementary",
+      "path": "Table_S2_severity_gene_support_GSE227908_4wk.csv",
+      "sha256": "05c3601f38cc7c60452ab8857a357a7d01558369b9b00064185a15a0ad166269",
+      "producer": "export_supplementary"
+    },
+    {
+      "root": "supplementary",
+      "path": "Table_S3_implant_vs_saline_macrophage.csv",
+      "sha256": "cfed22a8de60cfc0f79f9c5d1f95c9f0df1241c9eb2b16fa0a11e5e57696a7f2",
+      "producer": "export_supplementary"
+    },
+    {
+      "root": "supplementary",
+      "path": "Table_S4_pathway_enrichment_hallmark.csv",
+      "sha256": "4c5417aec6bce7f917c751af259adf6731a27655040bdaf338dfb04c41ecdb35",
+      "producer": "export_supplementary"
+    },
+    {
+      "root": "supplementary",
+      "path": "Table_S5_numbers_for_manuscript.csv",
+      "sha256": "d0e44c3b5e3dbdf89cdaff59d67a0916bb8bdf11a9db81899cd63b971818cc1b",
+      "producer": "export_supplementary"
+    },
+    {
+      "root": "supplementary",
+      "path": "Table_S6_label_scenario_summary.csv",
+      "sha256": "608796aff7c4a92713a1fbf2fecb42b94bfb536946731c553ed75f30ea169037",
+      "producer": "export_supplementary"
+    },
+    {
+      "root": "supplementary",
+      "path": "Table_S7_contaminant_source_tipping.csv",
+      "sha256": "070718b6c2891c094ae27ffd36f193453bced39610521a34f2521fd2ad46a8a5",
+      "producer": "export_supplementary"
+    },
+    {
+      "root": "supplementary",
+      "path": "Table_S8_provenance_audit.csv",
+      "sha256": "3a91f8093c67b282367e48fe47caee4dd87ff8a1531fb96d191cd13951f6b4ce",
+      "producer": "export_supplementary"
+    }
+  ]
+}

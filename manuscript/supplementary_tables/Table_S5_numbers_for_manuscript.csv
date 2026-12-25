@@ -1,0 +1,758 @@
+key,value,source_file,filter,label_scenario
+cells.Fibroblast_sorted.Fibroblast.ECM,1728,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.Fibroblast_sorted.Fibroblast.PCL,1441,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.Fibroblast_sorted.Fibroblast.Saline,1773,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.Macrophage_sorted.Macrophage.ECM,2259,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.Macrophage_sorted.Macrophage.PCL,1679,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.Macrophage_sorted.Macrophage.Saline,318,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.CD45_young.Macrophage.ECM,84,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.CD45_young.Macrophage.PCL,1209,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.CD45_young.Macrophage.Saline,762,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.CD45_old.Macrophage.ECM,104,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.CD45_old.Macrophage.PCL,407,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.CD45_old.Macrophage.Saline,1591,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.Fibroblast_sorted_6wk.Fibroblast.ECM,2424,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.Fibroblast_sorted_6wk.Fibroblast.PCL,3264,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.Fibroblast_sorted_6wk.Fibroblast.Saline,2038,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE203099.Macrophage.Control,7380,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE203099.Macrophage.Sponge,3817,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE203099.Macrophage.Silk,3146,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE203099.Fibroblast.Control,4,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE203099.Fibroblast.Sponge,2424,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE203099.Fibroblast.Silk,942,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE227908.Macrophage.Standard,4601,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE227908.Macrophage.MechStim,4647,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE227908.Fibroblast.Standard,4294,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE227908.Fibroblast.MechStim,2804,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE227908_4wk.Macrophage.Standard,3593,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE227908_4wk.Macrophage.MechStim,675,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE227908_4wk.Fibroblast.Standard,3534,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE227908_4wk.Fibroblast.MechStim,408,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.CD45_old.Neutrophil.ECM,1,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.CD45_old.Neutrophil.PCL,4,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.CD45_old.Neutrophil.Saline,150,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.CD45_young.Neutrophil.ECM,1,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.CD45_young.Neutrophil.PCL,11,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.CD45_young.Neutrophil.Saline,173,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.GSE203099.Neutrophil.Control,11,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE203099.Neutrophil.Sponge,1058,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE203099.Neutrophil.Silk,821,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE227908.Neutrophil.Standard,1291,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE227908.Neutrophil.MechStim,2183,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE227908_4wk.Neutrophil.Standard,546,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.GSE227908_4wk.Neutrophil.MechStim,4261,cell_counts_by_type_and_condition.csv,,scenario_independent
+cells.Macrophage_sorted.Neutrophil.ECM,0,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.Macrophage_sorted.Neutrophil.PCL,42,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.Macrophage_sorted.Neutrophil.Saline,0,cell_counts_by_type_and_condition.csv,,as_deposited
+cells.tested.min,84,DE_all_genes_all_datasets.csv,per contrast arm (n_cells_group / n_cells_ref) of the configured DE tables,as_deposited
+cells.tested.min_population,CD45_young Macrophage ECM,DE_all_genes_all_datasets.csv,per contrast arm (n_cells_group / n_cells_ref) of the configured DE tables,as_deposited
+cells.tested.max,4647,meta/DE_GSE227908.csv,per contrast arm (n_cells_group / n_cells_ref) of the configured DE tables,scenario_independent
+cells.tested.max_population,GSE227908 Macrophage MechStim,meta/DE_GSE227908.csv,per contrast arm (n_cells_group / n_cells_ref) of the configured DE tables,scenario_independent
+gse203099.concordance.B_cell,756 of 761 carry author label B,meta/annotation_vs_authors_GSE203099.csv,,scenario_independent
+gse203099.concordance.Dendritic,5038 of 5079 carry author label Mo-Mac/DC,meta/annotation_vs_authors_GSE203099.csv,,scenario_independent
+gse203099.concordance.Endothelial,1345 of 1467 carry author label Endothelial,meta/annotation_vs_authors_GSE203099.csv,,scenario_independent
+gse203099.concordance.Fibroblast,3182 of 3370 carry author label Fibroblast,meta/annotation_vs_authors_GSE203099.csv,,scenario_independent
+gse203099.concordance.Macrophage,14265 of 14343 carry author label Mo-Mac/DC,meta/annotation_vs_authors_GSE203099.csv,,scenario_independent
+gse203099.concordance.Monocyte,3387 of 3434 carry author label Mo-Mac/DC,meta/annotation_vs_authors_GSE203099.csv,,scenario_independent
+gse203099.concordance.Neutrophil,1865 of 1890 carry author label Neutrophil,meta/annotation_vs_authors_GSE203099.csv,,scenario_independent
+gse203099.concordance.T_NK,1016 of 1019 carry author label NK/T,meta/annotation_vs_authors_GSE203099.csv,,scenario_independent
+mac.ECM_vs_PCL.Retnla.log2FC,5.7,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Retnla.pct_ECM,78.4,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Retnla.pct_PCL,2.6,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Retnla.padj,0.0,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Mgl2.log2FC,1.82,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Mgl2.pct_ECM,41.4,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Mgl2.pct_PCL,5.2,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Mgl2.padj,2.4426547233723418e-147,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Cd163.log2FC,1.62,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Cd163.pct_ECM,24.5,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Cd163.pct_PCL,7.0,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Cd163.padj,2.4394490325480715e-49,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Mrc1.log2FC,1.29,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Mrc1.pct_ECM,89.6,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Mrc1.pct_PCL,71.9,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Mrc1.padj,5.883326163802126e-140,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Spp1.log2FC,-1.99,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Spp1.pct_ECM,59.1,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Spp1.pct_PCL,98.7,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Spp1.padj,3.9882278500292056e-293,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Il1b.log2FC,-1.96,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Il1b.pct_ECM,17.8,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Il1b.pct_PCL,62.2,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+mac.ECM_vs_PCL.Il1b.padj,1.221717012285863e-187,DE_all_genes_all_datasets.csv,"dataset=Macrophage_sorted, contrast=ECM_vs_PCL",as_deposited
+fib.PCL_vs_Saline.n_DE,528,DE_all_genes_all_datasets.csv,"padj<0.05, |log2FC|>=0.5",scenario_independent
+fib.PCL_vs_Saline.n_up,262,DE_all_genes_all_datasets.csv,"padj<0.05, |log2FC|>=0.5, higher in PCL",scenario_independent
+fib.PCL_vs_Saline.n_down,266,DE_all_genes_all_datasets.csv,"padj<0.05, |log2FC|>=0.5, higher in Saline",scenario_independent
+fib.ECM_vs_Saline.n_DE,320,DE_all_genes_all_datasets.csv,"padj<0.05, |log2FC|>=0.5",scenario_independent
+fib.ECM_vs_Saline.n_up,178,DE_all_genes_all_datasets.csv,"padj<0.05, |log2FC|>=0.5, higher in ECM",scenario_independent
+fib.ECM_vs_Saline.n_down,142,DE_all_genes_all_datasets.csv,"padj<0.05, |log2FC|>=0.5, higher in Saline",scenario_independent
+fib.ECM_vs_PCL.n_DE,123,DE_all_genes_all_datasets.csv,"padj<0.05, |log2FC|>=0.5",scenario_independent
+fib.ECM_vs_PCL.n_up,74,DE_all_genes_all_datasets.csv,"padj<0.05, |log2FC|>=0.5, higher in ECM",scenario_independent
+fib.ECM_vs_PCL.n_down,49,DE_all_genes_all_datasets.csv,"padj<0.05, |log2FC|>=0.5, higher in PCL",scenario_independent
+fib.PCL_vs_Saline.hallmark_EMT.n_genes,52,pathway_enrichment_hallmark.csv,,scenario_independent
+fib.PCL_vs_Saline.hallmark_EMT.padj,1.592479917242944e-33,pathway_enrichment_hallmark.csv,,scenario_independent
+fib.hallmark.n_significant_pathway_hits,58,pathway_enrichment_hallmark.csv,p_adj_BH<0.05,scenario_independent
+mac.hallmark.n_significant_pathway_hits,58,pathway_enrichment_hallmark.csv,p_adj_BH<0.05,as_deposited
+fib.noncycling.PCL_vs_Saline.n_DE,472,robustness/fibroblast_noncycling_DE.csv,"padj<0.05, |log2FC|>=0.5",scenario_independent
+fib.noncycling.ECM_vs_Saline.n_DE,293,robustness/fibroblast_noncycling_DE.csv,"padj<0.05, |log2FC|>=0.5",scenario_independent
+fib.noncycling.ECM_vs_PCL.n_DE,114,robustness/fibroblast_noncycling_DE.csv,"padj<0.05, |log2FC|>=0.5",scenario_independent
+hallmark.Macrophage_sorted.ECM_vs_Saline.up_in_Saline.TNFA_SIGNALING_VIA_NFKB.n_genes,35,pathway_enrichment_hallmark.csv,significant genes in the set,as_deposited
+hallmark.Macrophage_sorted.ECM_vs_Saline.up_in_Saline.TNFA_SIGNALING_VIA_NFKB.padj,1.218396907367552e-18,pathway_enrichment_hallmark.csv,,as_deposited
+hallmark.Macrophage_sorted.ECM_vs_Saline.up_in_Saline.INTERFERON_GAMMA_RESPONSE.n_genes,28,pathway_enrichment_hallmark.csv,significant genes in the set,as_deposited
+hallmark.Macrophage_sorted.ECM_vs_Saline.up_in_Saline.INTERFERON_GAMMA_RESPONSE.padj,2.586364443153922e-13,pathway_enrichment_hallmark.csv,,as_deposited
+hallmark.Macrophage_sorted.ECM_vs_PCL.up_in_PCL.INFLAMMATORY_RESPONSE.n_genes,21,pathway_enrichment_hallmark.csv,significant genes in the set,as_deposited
+hallmark.Macrophage_sorted.ECM_vs_PCL.up_in_PCL.INFLAMMATORY_RESPONSE.padj,1.7636233555732303e-08,pathway_enrichment_hallmark.csv,,as_deposited
+hallmark.Macrophage_sorted.ECM_vs_PCL.up_in_PCL.COMPLEMENT.n_genes,21,pathway_enrichment_hallmark.csv,significant genes in the set,as_deposited
+hallmark.Macrophage_sorted.ECM_vs_PCL.up_in_PCL.COMPLEMENT.padj,1.7636233555732303e-08,pathway_enrichment_hallmark.csv,,as_deposited
+hallmark.Fibroblast_sorted.PCL_vs_Saline.up_in_PCL.EPITHELIAL_MESENCHYMAL_TRANSITION.n_genes,52,pathway_enrichment_hallmark.csv,significant genes in the set,scenario_independent
+hallmark.Fibroblast_sorted.PCL_vs_Saline.up_in_PCL.EPITHELIAL_MESENCHYMAL_TRANSITION.padj,1.592479917242944e-33,pathway_enrichment_hallmark.csv,,scenario_independent
+implant.mac.n_up_min_sets,40,implant_vs_saline_macrophage.csv,significant and up in PCL_vs_Saline and ECM_vs_Saline in >= 2 of 3 GSE175889 macrophage library sets,as_deposited
+implant.mac.up_min_sets_genes,Retnla;Egr1;Mgl2;mt-Rnr1;mt-Rnr2;Nfkbiz;Jun;Mrc1;Btg2;Serinc3;Irf1;Ccl12;Trf;Fcrls;Gas6;Tent5a;Wwp1;Mef2c;Zfp36l1;F13a1;Ighm;Selenop;Marcks;Cfh;Abca9;Kctd12;Timp2;Jund;Hpgds;Tcf4;Cd2ap;Gbp7;Gm10076;Maf;Il6ra;Rnasel;Etv3;Fau;Srrm2;Rpsa,implant_vs_saline_macrophage.csv,significant and up in PCL_vs_Saline and ECM_vs_Saline in >= 2 of 3 GSE175889 macrophage library sets,as_deposited
+implant.mac.n_down_min_sets,79,implant_vs_saline_macrophage.csv,significant and down in PCL_vs_Saline and ECM_vs_Saline in >= 2 of 3 GSE175889 macrophage library sets,as_deposited
+implant.mac.down_min_sets_genes,Spp1;Arg1;Mmp12;Prdx1;Ctsl;Cxcl3;Clec4n;Cd9;Clec4d;Lgals3;S100a8;Cstb;Saa3;Fn1;Esd;S100a11;Il1rn;Anxa2;Slpi;Clec4e;Gm7204;Ctsk;Thbs1;Pkm;Eno1;Anxa1;Pdpn;S100a9;Ldha;Txn1;Gngt2;Ccl9;Lyz2;Adam8;Mmp19;Gm21399;Cd36;Gm45752;Mmp14;Cav1;Aprt;Hp;Gapdh;S100a6;Pla2g7;Plin2;Cd63-ps;Ms4a6d;S100a10;Cd44;Anxa4;Cd63;Capg;Itgb2;Ass1;Prdx5;Cd68;Prdx6;Ezr;Fxyd5;Atox1;Myl12a;Msrb1;Cd52;Prr13;Vim;Cxcl2;Cycs;Sgk1;Rnh1;Alas1;Anxa3;Txnrd1;Il2rg;Clic1;Cybb;Lcp1;Cyb5a;Tmem258,implant_vs_saline_macrophage.csv,significant and down in PCL_vs_Saline and ECM_vs_Saline in >= 2 of 3 GSE175889 macrophage library sets,as_deposited
+implant.mac.n_up_all_sets,0,implant_vs_saline_macrophage.csv,significant and up in PCL_vs_Saline and ECM_vs_Saline in >= 3 of 3 GSE175889 macrophage library sets,as_deposited
+implant.mac.up_all_sets_genes,,implant_vs_saline_macrophage.csv,significant and up in PCL_vs_Saline and ECM_vs_Saline in >= 3 of 3 GSE175889 macrophage library sets,as_deposited
+implant.mac.n_down_all_sets,0,implant_vs_saline_macrophage.csv,significant and down in PCL_vs_Saline and ECM_vs_Saline in >= 3 of 3 GSE175889 macrophage library sets,as_deposited
+implant.mac.down_all_sets_genes,,implant_vs_saline_macrophage.csv,significant and down in PCL_vs_Saline and ECM_vs_Saline in >= 3 of 3 GSE175889 macrophage library sets,as_deposited
+implant.mac.n_genes_tested,6071,implant_vs_saline_macrophage.csv,genes tested in >= 1 library set,as_deposited
+severity.Macrophage.n_up_both,28,meta/meta_severity_axis.csv,significant and up in more-fibrotic implant in both studies,as_deposited
+severity.Macrophage.n_down_both,9,meta/meta_severity_axis.csv,,as_deposited
+severity.Macrophage.up_genes,Slpi;S100a8;Il1b;Cxcl3;Ms4a4c;Plac8;AA467197;Lyz2;S100a11;Cd74;Slc7a11;Prdx1;Ccr2;Hp;H2-Ab1;S100a9;Sod2;H2-Aa;S100a10;Isg15;Esd;Prdx6;Ifitm3;Ccl9;H2-Eb1;Irf7;Pfn1;Ifitm2,meta/meta_severity_axis.csv,,as_deposited
+severity.Macrophage.down_genes,Igf1;Rpl37a;Rps29;Pmp22;Rps21;Rpl38;Rpl37;Aplp2;Rps27,meta/meta_severity_axis.csv,,as_deposited
+severity.Fibroblast.n_up_both,3,meta/meta_severity_axis.csv,significant and up in more-fibrotic implant in both studies,scenario_independent
+severity.Fibroblast.n_down_both,3,meta/meta_severity_axis.csv,,scenario_independent
+severity.Fibroblast.up_genes,Hp;Saa3;Bst2,meta/meta_severity_axis.csv,,scenario_independent
+severity.Fibroblast.down_genes,Smpd3;Igfbp5;Rps28,meta/meta_severity_axis.csv,,scenario_independent
+severity.Fibroblast.spearman_all_genes,-0.113,robustness/cross_study_pair_stats.csv,,scenario_independent
+severity.Fibroblast.overlap_up_odds_ratio,12.43,robustness/cross_study_pair_stats.csv,Haldane +0.5 on all cells,scenario_independent
+severity.Fibroblast.n_genes_shared,5375,robustness/cross_study_pair_stats.csv,,scenario_independent
+severity.Fibroblast.overlap_up_2x2,"both=3, A_only=44, B_only=33, neither=5295",robustness/cross_study_pair_stats.csv,,scenario_independent
+severity.Fibroblast.overlap_up_or_ci95,3.98-38.87,robustness/cross_study_pair_stats.csv,,scenario_independent
+severity.Fibroblast.overlap_up_null_or,"median=4.81, p95=8.43, emp_p=0.044",robustness/cross_study_pair_stats.csv,,scenario_independent
+severity.Macrophage.spearman_all_genes,0.1247,robustness/cross_study_pair_stats.csv,,as_deposited
+severity.Macrophage.overlap_up_odds_ratio,14.79,robustness/cross_study_pair_stats.csv,Haldane +0.5 on all cells,as_deposited
+severity.Macrophage.n_genes_shared,3674,robustness/cross_study_pair_stats.csv,,as_deposited
+severity.Macrophage.overlap_up_2x2,"both=28, A_only=208, B_only=31, neither=3407",robustness/cross_study_pair_stats.csv,,as_deposited
+severity.Macrophage.overlap_up_or_ci95,8.74-25.01,robustness/cross_study_pair_stats.csv,,as_deposited
+severity.Macrophage.overlap_up_null_or,"median=2.11, p95=3.57, emp_p=0.001",robustness/cross_study_pair_stats.csv,,as_deposited
+timecourse.ECM_vs_PCL.below_detection_early,5,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.ECM_vs_PCL.below_detection_late,7,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.ECM_vs_PCL.late,67,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.ECM_vs_PCL.persistent,38,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.ECM_vs_PCL.resolved,76,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.ECM_vs_PCL.reversed,2,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.ECM_vs_Saline.below_detection_early,7,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.ECM_vs_Saline.below_detection_late,36,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.ECM_vs_Saline.late,69,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.ECM_vs_Saline.persistent,39,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.ECM_vs_Saline.resolved,238,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.ECM_vs_Saline.reversed,7,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.PCL_vs_Saline.below_detection_early,7,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.PCL_vs_Saline.below_detection_late,50,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.PCL_vs_Saline.late,83,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.PCL_vs_Saline.persistent,112,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.PCL_vs_Saline.resolved,357,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.PCL_vs_Saline.reversed,9,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.PCL_vs_Saline.persistent_up_genes,Saa3;Cthrc1;Timp1;Hp;Postn;Col1a1;Cd44;Ccl2;Bgn;Col3a1;Ccl7;Tpm1;Col5a2;Chl1;Hif1a;Emb;Col1a2;Slc39a14;Cxcl12;Col5a1;Vmp1;Sparc;Serpina3n;S100a4;Cfb;Sfrp2;Cdh11;Lrrc17;Cxcl1;Fxyd5;Ppic;Plod2;Palld;Rian;Dram1;Lgals3;Enah;C1qtnf6;Mmp14;Fstl1;Fn1;Npm1;Cyp1b1;Lgmn;Plac8;Sdc1;Ptx3;Ugcg;Dclk1;Pxdn;Man2a1;Mmp3;Ext1;Aebp1;Ctsb;Ctsk;Ccl8;C4b,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+timecourse.PCL_vs_Saline.persistent_down_genes,Gsn;Myoc;Fmod;Smoc2;Gstm1;Ltbp4;Abca8a;Ogn;Fgl2;Sparcl1;Klf2;Dcn;Crispld2;Pmp22;Cxcl14;Lama2;Akap12;Abca8b;Col4a1;Txnip;Cebpd;Dkk2;Hmcn2;Camk2n1;Gpc3;Bmp2;Malat1;Cst3;Inmt;Plxdc2;Rarres2;Abca9;Tsc22d3;Tnxb;Ecm2;Jun;Hsd11b1;Socs3;Tcf4;Podn;Fos;Ppp1r15a;Adh1;Ier2;Nfib;Tmsb10;Eif1;Lrrc61;Id2;Zfp36;Cd9;Spock2;mt-Rnr1;Spry2,fibroblast_1wk_vs_6wk.csv,,scenario_independent
+pseudobulk.ECM_vs_PCL.n_genes_tested,10821,robustness/pseudobulk_macrophage_GSE175889.csv,genes after count filter,as_deposited
+pseudobulk.ECM_vs_PCL.n_padj_lt_0.05,1,robustness/pseudobulk_macrophage_GSE175889.csv,,as_deposited
+pseudobulk.ECM_vs_PCL.n_padj_lt_0.1,1,robustness/pseudobulk_macrophage_GSE175889.csv,,as_deposited
+pseudobulk.ECM_vs_PCL.genes_padj_lt_0.1,F11r,robustness/pseudobulk_macrophage_GSE175889.csv,,as_deposited
+pseudobulk.ECM_vs_Saline.n_genes_tested,10821,robustness/pseudobulk_macrophage_GSE175889.csv,genes after count filter,as_deposited
+pseudobulk.ECM_vs_Saline.n_padj_lt_0.05,47,robustness/pseudobulk_macrophage_GSE175889.csv,,as_deposited
+pseudobulk.ECM_vs_Saline.n_padj_lt_0.1,62,robustness/pseudobulk_macrophage_GSE175889.csv,,as_deposited
+pseudobulk.ECM_vs_Saline.genes_padj_lt_0.1,AA467197;Abi2;Agpat4;Alas1;Ap2a2;Arl5c;Ass1;Axl;Bcl2a1a;Bcl2a1d;Cbr2;Cd163;Cd209d;Cd9;Clcn5;Clec4d;Clec4e;Clec4n;Cstb;Cxcl16;Cybb;Ednrb;Esd;Ets1;Etv1;Etv5;F11r;Fpr2;Gngt2;Havcr2;Hbegf;Hp;Igsf6;Il1b;Il1rn;Itgal;Lmnb1;Lpcat2;Lyz2;Mcemp1;Mefv;Mgl2;Mmp14;Mrc1;Mt2;Nlrp1b;Pla2g7;Prdx1;Procr;Psd3;S100a11;S100a8;Sema4d;Sgk1;Slc11a1;Slc7a11;Slpi;Spp1;Tgm2;Tlr2;Tnfaip2;Traf1,robustness/pseudobulk_macrophage_GSE175889.csv,,as_deposited
+pseudobulk.PCL_vs_Saline.n_genes_tested,10821,robustness/pseudobulk_macrophage_GSE175889.csv,genes after count filter,as_deposited
+pseudobulk.PCL_vs_Saline.n_padj_lt_0.05,1,robustness/pseudobulk_macrophage_GSE175889.csv,,as_deposited
+pseudobulk.PCL_vs_Saline.n_padj_lt_0.1,1,robustness/pseudobulk_macrophage_GSE175889.csv,,as_deposited
+pseudobulk.PCL_vs_Saline.genes_padj_lt_0.1,Mmp9,robustness/pseudobulk_macrophage_GSE175889.csv,,as_deposited
+libraries.ECM_vs_PCL.CD45_old_vs_CD45_young.rho,0.2428,robustness/macrophage_library_pair_rho.csv,,as_deposited
+libraries.ECM_vs_PCL.CD45_old_vs_Macrophage_sorted.rho,0.0226,robustness/macrophage_library_pair_rho.csv,,as_deposited
+libraries.ECM_vs_PCL.CD45_young_vs_Macrophage_sorted.rho,-0.1069,robustness/macrophage_library_pair_rho.csv,,as_deposited
+libraries.ECM_vs_Saline.CD45_old_vs_CD45_young.rho,0.6605,robustness/macrophage_library_pair_rho.csv,,as_deposited
+libraries.ECM_vs_Saline.CD45_old_vs_Macrophage_sorted.rho,-0.227,robustness/macrophage_library_pair_rho.csv,,as_deposited
+libraries.ECM_vs_Saline.CD45_young_vs_Macrophage_sorted.rho,-0.3428,robustness/macrophage_library_pair_rho.csv,,as_deposited
+libraries.PCL_vs_Saline.CD45_old_vs_CD45_young.rho,0.4495,robustness/macrophage_library_pair_rho.csv,,as_deposited
+libraries.PCL_vs_Saline.CD45_old_vs_Macrophage_sorted.rho,-0.597,robustness/macrophage_library_pair_rho.csv,,as_deposited
+libraries.PCL_vs_Saline.CD45_young_vs_Macrophage_sorted.rho,-0.5837,robustness/macrophage_library_pair_rho.csv,,as_deposited
+audit.CD45_old.rank1,"ECM->PCL, PCL->Saline, Saline->ECM (identity=False, mean rho=0.2129)",robustness/gse175889_label_permutation_audit.csv,,scenario_independent
+audit.CD45_old.rank2,"ECM->ECM, PCL->Saline, Saline->PCL (identity=False, mean rho=0.1914)",robustness/gse175889_label_permutation_audit.csv,,scenario_independent
+audit.CD45_old.rank3,"ECM->Saline, PCL->PCL, Saline->ECM (identity=False, mean rho=0.0237)",robustness/gse175889_label_permutation_audit.csv,,scenario_independent
+audit.CD45_old.rank4,"ECM->Saline, PCL->ECM, Saline->PCL (identity=False, mean rho=-0.0936)",robustness/gse175889_label_permutation_audit.csv,,scenario_independent
+audit.CD45_old.rank5,"ECM->ECM, PCL->PCL, Saline->Saline (identity=True, mean rho=-0.108)",robustness/gse175889_label_permutation_audit.csv,,scenario_independent
+audit.CD45_old.rank6,"ECM->PCL, PCL->ECM, Saline->Saline (identity=False, mean rho=-0.2038)",robustness/gse175889_label_permutation_audit.csv,,scenario_independent
+audit.CD45_young.rank1,"ECM->PCL, PCL->Saline, Saline->ECM (identity=False, mean rho=0.2964)",robustness/gse175889_label_permutation_audit.csv,,scenario_independent
+audit.CD45_young.rank2,"ECM->ECM, PCL->Saline, Saline->PCL (identity=False, mean rho=0.0782)",robustness/gse175889_label_permutation_audit.csv,,scenario_independent
+audit.CD45_young.rank3,"ECM->Saline, PCL->PCL, Saline->ECM (identity=False, mean rho=0.0503)",robustness/gse175889_label_permutation_audit.csv,,scenario_independent
+audit.CD45_young.rank4,"ECM->Saline, PCL->ECM, Saline->PCL (identity=False, mean rho=-0.0867)",robustness/gse175889_label_permutation_audit.csv,,scenario_independent
+audit.CD45_young.rank5,"ECM->PCL, PCL->ECM, Saline->Saline (identity=False, mean rho=-0.1103)",robustness/gse175889_label_permutation_audit.csv,,scenario_independent
+audit.CD45_young.rank6,"ECM->ECM, PCL->PCL, Saline->Saline (identity=True, mean rho=-0.1914)",robustness/gse175889_label_permutation_audit.csv,,scenario_independent
+audit_contrast.CD45_old.top,"ECM->PCL, PCL->Saline, Saline->ECM (PCL_vs_Saline rho=0.4717, ECM_vs_PCL rho=0.4057, mean=0.3377)",robustness/gse175889_contrast_rotation_audit.csv,,as_deposited
+audit_contrast.CD45_old.identity,"PCL_vs_Saline rho=-0.597, ECM_vs_PCL rho=0.0226, mean=-0.2671",robustness/gse175889_contrast_rotation_audit.csv,,as_deposited
+audit_contrast.CD45_old.top.rho_PCL_vs_Saline,0.4717,robustness/gse175889_contrast_rotation_audit.csv,"reference_set=Macrophage_sorted, mapping=ECM->PCL, PCL->Saline, Saline->ECM",as_deposited
+audit_contrast.CD45_old.top.rho_ECM_vs_Saline,0.1356,robustness/gse175889_contrast_rotation_audit.csv,"reference_set=Macrophage_sorted, mapping=ECM->PCL, PCL->Saline, Saline->ECM",as_deposited
+audit_contrast.CD45_old.top.rho_ECM_vs_PCL,0.4057,robustness/gse175889_contrast_rotation_audit.csv,"reference_set=Macrophage_sorted, mapping=ECM->PCL, PCL->Saline, Saline->ECM",as_deposited
+audit_contrast.CD45_old.top.mean_contrast_rho,0.3377,robustness/gse175889_contrast_rotation_audit.csv,"reference_set=Macrophage_sorted, mapping=ECM->PCL, PCL->Saline, Saline->ECM",as_deposited
+audit_contrast.CD45_old.identity.rho_PCL_vs_Saline,-0.597,robustness/gse175889_contrast_rotation_audit.csv,"reference_set=Macrophage_sorted, mapping=ECM->ECM, PCL->PCL, Saline->Saline",as_deposited
+audit_contrast.CD45_old.identity.rho_ECM_vs_Saline,-0.227,robustness/gse175889_contrast_rotation_audit.csv,"reference_set=Macrophage_sorted, mapping=ECM->ECM, PCL->PCL, Saline->Saline",as_deposited
+audit_contrast.CD45_old.identity.rho_ECM_vs_PCL,0.0226,robustness/gse175889_contrast_rotation_audit.csv,"reference_set=Macrophage_sorted, mapping=ECM->ECM, PCL->PCL, Saline->Saline",as_deposited
+audit_contrast.CD45_old.identity.mean_contrast_rho,-0.2671,robustness/gse175889_contrast_rotation_audit.csv,"reference_set=Macrophage_sorted, mapping=ECM->ECM, PCL->PCL, Saline->Saline",as_deposited
+audit_contrast.CD45_young.top,"ECM->PCL, PCL->Saline, Saline->ECM (PCL_vs_Saline rho=0.5569, ECM_vs_PCL rho=0.3264, mean=0.3886)",robustness/gse175889_contrast_rotation_audit.csv,,as_deposited
+audit_contrast.CD45_young.identity,"PCL_vs_Saline rho=-0.5837, ECM_vs_PCL rho=-0.1069, mean=-0.3445",robustness/gse175889_contrast_rotation_audit.csv,,as_deposited
+audit_contrast.CD45_young.top.rho_PCL_vs_Saline,0.5569,robustness/gse175889_contrast_rotation_audit.csv,"reference_set=Macrophage_sorted, mapping=ECM->PCL, PCL->Saline, Saline->ECM",as_deposited
+audit_contrast.CD45_young.top.rho_ECM_vs_Saline,0.2825,robustness/gse175889_contrast_rotation_audit.csv,"reference_set=Macrophage_sorted, mapping=ECM->PCL, PCL->Saline, Saline->ECM",as_deposited
+audit_contrast.CD45_young.top.rho_ECM_vs_PCL,0.3264,robustness/gse175889_contrast_rotation_audit.csv,"reference_set=Macrophage_sorted, mapping=ECM->PCL, PCL->Saline, Saline->ECM",as_deposited
+audit_contrast.CD45_young.top.mean_contrast_rho,0.3886,robustness/gse175889_contrast_rotation_audit.csv,"reference_set=Macrophage_sorted, mapping=ECM->PCL, PCL->Saline, Saline->ECM",as_deposited
+audit_contrast.CD45_young.identity.rho_PCL_vs_Saline,-0.5837,robustness/gse175889_contrast_rotation_audit.csv,"reference_set=Macrophage_sorted, mapping=ECM->ECM, PCL->PCL, Saline->Saline",as_deposited
+audit_contrast.CD45_young.identity.rho_ECM_vs_Saline,-0.3428,robustness/gse175889_contrast_rotation_audit.csv,"reference_set=Macrophage_sorted, mapping=ECM->ECM, PCL->PCL, Saline->Saline",as_deposited
+audit_contrast.CD45_young.identity.rho_ECM_vs_PCL,-0.1069,robustness/gse175889_contrast_rotation_audit.csv,"reference_set=Macrophage_sorted, mapping=ECM->ECM, PCL->PCL, Saline->Saline",as_deposited
+audit_contrast.CD45_young.identity.mean_contrast_rho,-0.3445,robustness/gse175889_contrast_rotation_audit.csv,"reference_set=Macrophage_sorted, mapping=ECM->ECM, PCL->PCL, Saline->Saline",as_deposited
+monocyte_filter_indep.Macrophage_sorted.t0.pct_excluded.ECM,53.34,robustness/monocyte_filter_independent_retention.csv,,as_deposited
+monocyte_filter_indep.Macrophage_sorted.t0.pct_excluded.PCL,84.28,robustness/monocyte_filter_independent_retention.csv,,as_deposited
+monocyte_filter_indep.Macrophage_sorted.t0.pct_excluded.Saline,79.56,robustness/monocyte_filter_independent_retention.csv,,as_deposited
+monocyte_filter_indep.Macrophage_sorted.t0.25.pct_excluded.ECM,22.49,robustness/monocyte_filter_independent_retention.csv,,as_deposited
+monocyte_filter_indep.Macrophage_sorted.t0.25.pct_excluded.PCL,63.79,robustness/monocyte_filter_independent_retention.csv,,as_deposited
+monocyte_filter_indep.Macrophage_sorted.t0.25.pct_excluded.Saline,53.77,robustness/monocyte_filter_independent_retention.csv,,as_deposited
+monocyte_filter_indep.Macrophage_sorted.t0.5.pct_excluded.ECM,6.02,robustness/monocyte_filter_independent_retention.csv,,as_deposited
+monocyte_filter_indep.Macrophage_sorted.t0.5.pct_excluded.PCL,37.05,robustness/monocyte_filter_independent_retention.csv,,as_deposited
+monocyte_filter_indep.Macrophage_sorted.t0.5.pct_excluded.Saline,24.21,robustness/monocyte_filter_independent_retention.csv,,as_deposited
+monocyte_filter_indep.GSE227908.t0.pct_excluded.Standard,64.64,robustness/monocyte_filter_independent_retention.csv,,as_deposited
+monocyte_filter_indep.GSE227908.t0.pct_excluded.MechStim,78.85,robustness/monocyte_filter_independent_retention.csv,,as_deposited
+monocyte_filter_indep.GSE227908.t0.25.pct_excluded.Standard,37.69,robustness/monocyte_filter_independent_retention.csv,,as_deposited
+monocyte_filter_indep.GSE227908.t0.25.pct_excluded.MechStim,54.92,robustness/monocyte_filter_independent_retention.csv,,as_deposited
+monocyte_filter_indep.GSE227908.t0.5.pct_excluded.Standard,17.26,robustness/monocyte_filter_independent_retention.csv,,as_deposited
+monocyte_filter_indep.GSE227908.t0.5.pct_excluded.MechStim,28.36,robustness/monocyte_filter_independent_retention.csv,,as_deposited
+monocyte_filter_indep.GSE227908.t0.severity_up_retained,21 of 28,robustness/sensitivity_monocyte_filtered_independent_DE.csv,"independent monocyte score <= 0, GSE227908",as_deposited
+monocyte_filter_indep.GSE227908.t0.severity_down_retained,7 of 9,robustness/sensitivity_monocyte_filtered_independent_DE.csv,"independent monocyte score <= 0, GSE227908",as_deposited
+monocyte_filter_indep.GSE227908.t0.25.severity_up_retained,20 of 28,robustness/sensitivity_monocyte_filtered_independent_DE.csv,"independent monocyte score <= 0.25, GSE227908",as_deposited
+monocyte_filter_indep.GSE227908.t0.25.severity_down_retained,7 of 9,robustness/sensitivity_monocyte_filtered_independent_DE.csv,"independent monocyte score <= 0.25, GSE227908",as_deposited
+monocyte_filter_indep.GSE227908.t0.5.severity_up_retained,22 of 28,robustness/sensitivity_monocyte_filtered_independent_DE.csv,"independent monocyte score <= 0.5, GSE227908",as_deposited
+monocyte_filter_indep.GSE227908.t0.5.severity_down_retained,8 of 9,robustness/sensitivity_monocyte_filtered_independent_DE.csv,"independent monocyte score <= 0.5, GSE227908",as_deposited
+monocyte_filter_indep.Macrophage_sorted.t0.severity_up_retained,16 of 28,robustness/sensitivity_monocyte_filtered_independent_DE.csv,"independent monocyte score <= 0, Macrophage_sorted",as_deposited
+monocyte_filter_indep.Macrophage_sorted.t0.severity_down_retained,6 of 9,robustness/sensitivity_monocyte_filtered_independent_DE.csv,"independent monocyte score <= 0, Macrophage_sorted",as_deposited
+monocyte_filter_indep.Macrophage_sorted.t0.25.severity_up_retained,19 of 28,robustness/sensitivity_monocyte_filtered_independent_DE.csv,"independent monocyte score <= 0.25, Macrophage_sorted",as_deposited
+monocyte_filter_indep.Macrophage_sorted.t0.25.severity_down_retained,7 of 9,robustness/sensitivity_monocyte_filtered_independent_DE.csv,"independent monocyte score <= 0.25, Macrophage_sorted",as_deposited
+monocyte_filter_indep.Macrophage_sorted.t0.5.severity_up_retained,22 of 28,robustness/sensitivity_monocyte_filtered_independent_DE.csv,"independent monocyte score <= 0.5, Macrophage_sorted",as_deposited
+monocyte_filter_indep.Macrophage_sorted.t0.5.severity_down_retained,9 of 9,robustness/sensitivity_monocyte_filtered_independent_DE.csv,"independent monocyte score <= 0.5, Macrophage_sorted",as_deposited
+severity_support.Macrophage_sorted.same_direction,37 of 37 (37 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.Macrophage_sorted.opposite_direction,0 of 37 (37 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.Macrophage_sorted.sig_same_direction,37 of 37 (37 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.Macrophage_sorted.sig_opposite_direction,0 of 37 (37 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.Macrophage_sorted.sig_same_fdr_only,37 of 37 (37 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.Macrophage_sorted.sig_opposite_fdr_only,0 of 37 (37 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.CD45_young.same_direction,11 of 37 (26 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.CD45_young.opposite_direction,15 of 37 (26 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.CD45_young.sig_same_direction,2 of 37 (26 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.CD45_young.sig_opposite_direction,5 of 37 (26 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.CD45_young.sig_same_fdr_only,3 of 37 (26 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.CD45_young.sig_opposite_fdr_only,7 of 37 (26 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.CD45_old.same_direction,12 of 37 (28 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.CD45_old.opposite_direction,16 of 37 (28 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.CD45_old.sig_same_direction,10 of 37 (28 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.CD45_old.sig_opposite_direction,7 of 37 (28 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.CD45_old.sig_same_fdr_only,10 of 37 (28 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.CD45_old.sig_opposite_fdr_only,9 of 37 (28 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.pseudobulk.same_direction,31 of 37 (37 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.pseudobulk.opposite_direction,6 of 37 (37 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.pseudobulk.sig_same_direction,0 of 37 (37 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.pseudobulk.sig_opposite_direction,0 of 37 (37 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.pseudobulk.sig_same_fdr_only,0 of 37 (37 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.pseudobulk.sig_opposite_fdr_only,0 of 37 (37 tested),robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.pseudobulk.n_padj_gt_0.99,36 of 37,robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.pseudobulk.padj_max,0.9998857396066384,robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.pseudobulk.padj_min,0.7309702043521382,robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_support.pseudobulk.padj_min_gene,Il1b,robustness/macrophage_severity_gene_support.csv,"macrophage severity genes (both studies), GSE175889 ECM_vs_PCL",as_deposited
+severity_replicate.Fibroblast.GSE227908_2wk.same_direction,6 of 6 (6 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Fibroblast severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.GSE227908_2wk.opposite_direction,0 of 6 (6 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Fibroblast severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.GSE227908_2wk.sig_same_direction,6 of 6 (6 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Fibroblast severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.GSE227908_2wk.sig_opposite_direction,0 of 6 (6 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Fibroblast severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.GSE227908_2wk.sig_same_fdr_only,6 of 6 (6 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Fibroblast severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.GSE227908_2wk.sig_opposite_fdr_only,0 of 6 (6 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Fibroblast severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.GSE227908_4wk.same_direction,1 of 6 (6 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Fibroblast severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.GSE227908_4wk.opposite_direction,5 of 6 (6 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Fibroblast severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.GSE227908_4wk.sig_same_direction,0 of 6 (6 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Fibroblast severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.GSE227908_4wk.sig_opposite_direction,4 of 6 (6 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Fibroblast severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.GSE227908_4wk.sig_same_fdr_only,1 of 6 (6 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Fibroblast severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.GSE227908_4wk.sig_opposite_fdr_only,4 of 6 (6 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Fibroblast severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.Hp.log2FC,0.166,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Fibroblast, GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.Hp.padj,0.003074381510264,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Fibroblast, GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.Saa3.log2FC,-0.512,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Fibroblast, GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.Saa3.padj,1.2436621766393482e-09,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Fibroblast, GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.Bst2.log2FC,-0.531,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Fibroblast, GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.Bst2.padj,1.9025324393575887e-22,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Fibroblast, GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.Smpd3.log2FC,1.866,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Fibroblast, GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.Smpd3.padj,1.8015059543105077e-42,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Fibroblast, GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.Igfbp5.log2FC,0.111,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Fibroblast, GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.Igfbp5.padj,0.5025406625243968,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Fibroblast, GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.Rps28.log2FC,1.048,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Fibroblast, GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Fibroblast.Rps28.padj,5.226350947974878e-140,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Fibroblast, GSE227908_4wk MechStim_vs_Standard",scenario_independent
+severity_replicate.Macrophage.GSE227908_2wk.same_direction,37 of 37 (37 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Macrophage severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.GSE227908_2wk.opposite_direction,0 of 37 (37 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Macrophage severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.GSE227908_2wk.sig_same_direction,37 of 37 (37 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Macrophage severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.GSE227908_2wk.sig_opposite_direction,0 of 37 (37 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Macrophage severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.GSE227908_2wk.sig_same_fdr_only,37 of 37 (37 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Macrophage severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.GSE227908_2wk.sig_opposite_fdr_only,0 of 37 (37 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Macrophage severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.GSE227908_4wk.same_direction,19 of 37 (36 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Macrophage severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.GSE227908_4wk.opposite_direction,17 of 37 (36 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Macrophage severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.GSE227908_4wk.sig_same_direction,5 of 37 (36 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Macrophage severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.GSE227908_4wk.sig_opposite_direction,1 of 37 (36 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Macrophage severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.GSE227908_4wk.sig_same_fdr_only,12 of 37 (36 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Macrophage severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.GSE227908_4wk.sig_opposite_fdr_only,16 of 37 (36 tested),robustness/severity_gene_support_GSE227908_4wk.csv,"Macrophage severity genes (both studies), GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Slpi.log2FC,1.021,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Slpi.padj,5.327450661219222e-59,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.S100a8.log2FC,2.976,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.S100a8.padj,0.0,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Il1b.log2FC,-0.006,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Il1b.padj,6.491359851469825e-10,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Cxcl3.log2FC,0.41,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Cxcl3.padj,2.5978699214355625e-11,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Ms4a4c.log2FC,-0.352,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Ms4a4c.padj,2.58971906088643e-07,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Plac8.log2FC,0.423,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Plac8.padj,0.0025825232700627,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.AA467197.log2FC,,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.AA467197.padj,,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Lyz2.log2FC,-0.322,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Lyz2.padj,9.263968137070745e-19,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.S100a11.log2FC,-0.376,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.S100a11.padj,1.2556568031063056e-13,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Cd74.log2FC,0.238,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Cd74.padj,0.0068564115414561,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Slc7a11.log2FC,0.105,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Slc7a11.padj,0.9583807477734192,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Prdx1.log2FC,-0.31,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Prdx1.padj,1.380900759919516e-13,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Ccr2.log2FC,0.185,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Ccr2.padj,0.5762938730773762,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Hp.log2FC,0.062,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Hp.padj,0.1650486417583201,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.H2-Ab1.log2FC,0.136,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.H2-Ab1.padj,0.1208875170530139,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.S100a9.log2FC,2.551,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.S100a9.padj,0.0,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Sod2.log2FC,0.012,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Sod2.padj,0.0437336136015435,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.H2-Aa.log2FC,-0.069,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.H2-Aa.padj,0.636719292180726,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.S100a10.log2FC,-0.453,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.S100a10.padj,1.6539368324428845e-07,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Isg15.log2FC,-0.325,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Isg15.padj,9.412062016204984e-06,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Esd.log2FC,0.09,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Esd.padj,0.0568195086236718,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Prdx6.log2FC,0.081,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Prdx6.padj,0.0517564212534019,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Ifitm3.log2FC,-0.185,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Ifitm3.padj,3.285718905558838e-05,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Ccl9.log2FC,0.547,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Ccl9.padj,1.533218577644528e-13,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.H2-Eb1.log2FC,0.103,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.H2-Eb1.padj,0.1142521230036125,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Irf7.log2FC,-0.264,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Irf7.padj,1.020269478379036e-09,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Pfn1.log2FC,0.259,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Pfn1.padj,1.21344071105818e-06,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Ifitm2.log2FC,-0.075,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Ifitm2.padj,0.0010463979590111,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Igf1.log2FC,-0.507,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Igf1.padj,2.7059645807747463e-16,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Rpl37a.log2FC,0.262,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Rpl37a.padj,8.748865996996267e-19,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Rps29.log2FC,0.447,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Rps29.padj,2.893196967713348e-52,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Pmp22.log2FC,-0.228,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Pmp22.padj,1.4730582851873284e-07,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Rps21.log2FC,0.163,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Rps21.padj,8.42816211257371e-05,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Rpl38.log2FC,0.243,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Rpl38.padj,8.641481415313474e-12,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Rpl37.log2FC,0.284,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Rpl37.padj,2.1952010289483145e-14,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Aplp2.log2FC,-0.224,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Aplp2.padj,1.0266509291754466e-08,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Rps27.log2FC,0.54,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+severity_replicate.Macrophage.Rps27.padj,1.4958468977350308e-50,robustness/severity_gene_support_GSE227908_4wk.csv,"cell_type=Macrophage, GSE227908_4wk MechStim_vs_Standard",as_deposited
+hallmark.n_human_gene_entries,7322,hallmark_mouse_coverage.csv,,scenario_independent
+hallmark.n_mapped_to_mouse,6913,hallmark_mouse_coverage.csv,"HCOP, >=3 sources, one mouse ortholog",scenario_independent
+hallmark.pct_mapped,94.4,hallmark_mouse_coverage.csv,,scenario_independent
+fib.PROGENy.TGFb.ECM,4.931,robustness/fibroblast_progeny_mean_by_condition.csv,,scenario_independent
+fib.PROGENy.TGFb.PCL,5.735,robustness/fibroblast_progeny_mean_by_condition.csv,,scenario_independent
+fib.PROGENy.TGFb.Saline,3.621,robustness/fibroblast_progeny_mean_by_condition.csv,,scenario_independent
+fib.CollecTRI.Myc.ECM,6.838,robustness/fibroblast_collectri_mean_by_condition.csv,,scenario_independent
+fib.CollecTRI.Myc.PCL,8.23,robustness/fibroblast_collectri_mean_by_condition.csv,,scenario_independent
+fib.CollecTRI.Myc.Saline,6.477,robustness/fibroblast_collectri_mean_by_condition.csv,,scenario_independent
+qc.doublets.Macrophage_sorted.ECM.GSM5350814.n_called,41/2274 (called),robustness/doublet_summary.csv,"Scrublet on all cells, top-k at x1 expected rate",as_deposited
+qc.doublets.Macrophage_sorted.PCL.GSM5350815.n_called,24/1749 (called),robustness/doublet_summary.csv,"Scrublet on all cells, top-k at x1 expected rate",as_deposited
+qc.doublets.Macrophage_sorted.Saline.GSM5350816.n_called,0/327 (indeterminate),robustness/doublet_summary.csv,"Scrublet on all cells, top-k at x1 expected rate",as_deposited
+qc.doublets.GSE227908.Standard.GSM7110608_C.n_called,1531/13835 (called),robustness/doublet_summary.csv,"Scrublet on all cells, top-k at x1 expected rate",as_deposited
+qc.doublets.GSE227908.MechStim.GSM7110610_M.n_called,960/10954 (called),robustness/doublet_summary.csv,"Scrublet on all cells, top-k at x1 expected rate",as_deposited
+qc.contaminant_source.Macrophage_sorted.ECM.GSM5350814.estimated_fraction,0.0213 (borrowed),robustness/contaminant_source_fraction.csv,"anchor-marker estimate, all anchors and source cells",as_deposited
+qc.contaminant_source.Macrophage_sorted.PCL.GSM5350815.estimated_fraction,0.0199 (own_library),robustness/contaminant_source_fraction.csv,"anchor-marker estimate, all anchors and source cells",as_deposited
+qc.contaminant_source.Macrophage_sorted.Saline.GSM5350816.estimated_fraction,0.0163 (borrowed),robustness/contaminant_source_fraction.csv,"anchor-marker estimate, all anchors and source cells",as_deposited
+qc.contaminant_source.GSE227908.Standard.GSM7110608_C.estimated_fraction,0.0129 (own_library),robustness/contaminant_source_fraction.csv,"anchor-marker estimate, all anchors and source cells",as_deposited
+qc.contaminant_source.GSE227908.MechStim.GSM7110610_M.estimated_fraction,0.0088 (own_library),robustness/contaminant_source_fraction.csv,"anchor-marker estimate, all anchors and source cells",as_deposited
+qc.contaminant_source.Macrophage_sorted.AA467197.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Ccl9.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Ccr2.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Cd74.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Cxcl3.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Esd.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.H2-Aa.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.H2-Ab1.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.H2-Eb1.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Hp.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Ifitm2.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Ifitm3.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Il1b.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Irf7.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Isg15.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Lyz2.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Ms4a4c.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Pfn1.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Plac8.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Prdx1.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Prdx6.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.S100a10.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.S100a11.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.S100a8.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.S100a9.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Slc7a11.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Slpi.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Sod2.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Aplp2.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Igf1.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Pmp22.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Rpl37.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Rpl37a.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Rpl38.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Rps21.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Rps27.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Rps29.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.AA467197.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Ccl9.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Ccr2.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Cd74.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Cxcl3.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Esd.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.H2-Aa.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.H2-Ab1.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.H2-Eb1.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Hp.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Ifitm2.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Ifitm3.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Il1b.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Irf7.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Isg15.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Lyz2.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Ms4a4c.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Pfn1.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Plac8.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Prdx1.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Prdx6.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.S100a10.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.S100a11.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.S100a8.more_fibrotic_only.tipping_fraction,0.1,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.S100a9.more_fibrotic_only.tipping_fraction,0.1,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Slc7a11.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Slpi.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Sod2.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Aplp2.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Igf1.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Pmp22.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Rpl37.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Rpl37a.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Rpl38.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Rps21.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Rps27.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.Macrophage_sorted.Rps29.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.AA467197.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Ccl9.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Ccr2.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Cd74.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Cxcl3.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Esd.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.H2-Aa.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.H2-Ab1.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.H2-Eb1.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Hp.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Ifitm2.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Ifitm3.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Il1b.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Irf7.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Isg15.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Lyz2.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Ms4a4c.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Pfn1.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Plac8.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Prdx1.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Prdx6.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.S100a10.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.S100a11.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.S100a8.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.S100a9.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Slc7a11.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Slpi.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Sod2.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Aplp2.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Igf1.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Pmp22.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Rpl37.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Rpl37a.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Rpl38.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Rps21.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Rps27.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Rps29.symmetric.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.AA467197.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Ccl9.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Ccr2.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Cd74.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Cxcl3.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Esd.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.H2-Aa.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.H2-Ab1.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.H2-Eb1.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Hp.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Ifitm2.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Ifitm3.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Il1b.more_fibrotic_only.tipping_fraction,0.15,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Irf7.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Isg15.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Lyz2.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Ms4a4c.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Pfn1.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Plac8.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Prdx1.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Prdx6.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.S100a10.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.S100a11.more_fibrotic_only.tipping_fraction,0.1,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.S100a8.more_fibrotic_only.tipping_fraction,0.15,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.S100a9.more_fibrotic_only.tipping_fraction,0.05,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Slc7a11.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Slpi.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Sod2.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Aplp2.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Igf1.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Pmp22.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Rpl37.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Rpl37a.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Rpl38.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Rps21.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Rps27.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+qc.contaminant_source.GSE227908.Rps29.more_fibrotic_only.tipping_fraction,never,robustness/contaminant_source_tipping.csv,,as_deposited
+downsampling.de.Fibroblast_sorted.ECM_vs_Saline,"n_per_group=1728, median=321 (IQR 319-323)",robustness/downsampling_de_stability.csv,,scenario_independent
+downsampling.de.Fibroblast_sorted.PCL_vs_Saline,"n_per_group=1441, median=533 (IQR 530-535)",robustness/downsampling_de_stability.csv,,scenario_independent
+downsampling.de.Fibroblast_sorted_6wk.ECM_vs_Saline,"n_per_group=1728, median=123 (IQR 122-126)",robustness/downsampling_de_stability.csv,,scenario_independent
+downsampling.de.Fibroblast_sorted_6wk.PCL_vs_Saline,"n_per_group=1441, median=212 (IQR 208-219)",robustness/downsampling_de_stability.csv,,scenario_independent
+downsampling.de.GSE227908.MechStim_vs_Standard,"n_per_group=4601, median=98 (IQR 97-98)",robustness/downsampling_de_stability.csv,,as_deposited
+downsampling.de.Macrophage_sorted.ECM_vs_PCL,"n_per_group=1679, median=416 (IQR 414-418)",robustness/downsampling_de_stability.csv,,as_deposited
+downsampling.overlap.fibroblast_persistent_PCL_vs_Saline,"baseline=112, >=80%_repeats=94, 100%_repeats=82, median_rate=1.0",robustness/downsampling_overlap_stability.csv,,scenario_independent
+downsampling.overlap.fibroblast_persistent_ECM_vs_Saline,"baseline=39, >=80%_repeats=36, 100%_repeats=33, median_rate=1.0",robustness/downsampling_overlap_stability.csv,,scenario_independent
+downsampling.overlap.severity_mac_up,"baseline=28, >=80%_repeats=28, 100%_repeats=27, median_rate=1.0",robustness/downsampling_overlap_stability.csv,,as_deposited
+downsampling.overlap.severity_mac_down,"baseline=9, >=80%_repeats=9, 100%_repeats=9, median_rate=1.0",robustness/downsampling_overlap_stability.csv,,as_deposited
+scenario.severity.Macrophage.n_up,28,robustness/label_scenario_summary.csv,,as_deposited
+scenario.severity.Macrophage.or_up,14.79,robustness/label_scenario_summary.csv,Haldane,as_deposited
+scenario.severity.Macrophage.or_up_ci95,8.74-25.01,robustness/label_scenario_summary.csv,Woolf,as_deposited
+scenario.severity.Macrophage.or_up_null_p,0.001,robustness/label_scenario_summary.csv,matched null,as_deposited
+scenario.severity.Macrophage.n_down,9,robustness/label_scenario_summary.csv,,as_deposited
+scenario.severity.Macrophage.or_down,9.21,robustness/label_scenario_summary.csv,Haldane,as_deposited
+scenario.severity.Macrophage.or_down_ci95,4.29-19.77,robustness/label_scenario_summary.csv,Woolf,as_deposited
+scenario.severity.Macrophage.or_down_null_p,0.028,robustness/label_scenario_summary.csv,matched null,as_deposited
+scenario.implant_vs_saline.n_genes,119,robustness/label_scenario_summary.csv,,as_deposited
+scenario.pseudobulk.PCL_vs_Saline.n_padj_lt_0.05,1,robustness/label_scenario_summary.csv,,as_deposited
+scenario.pseudobulk.ECM_vs_Saline.n_padj_lt_0.05,47,robustness/label_scenario_summary.csv,,as_deposited
+scenario.pseudobulk.ECM_vs_PCL.n_padj_lt_0.05,1,robustness/label_scenario_summary.csv,,as_deposited
+scenario.severity.Macrophage.n_reference_genes_kept,37 of 37,robustness/label_scenario_summary.csv,reference = as_deposited severity genes,as_deposited
+scenario.severity.Macrophage.n_up.cd45_rotated,28,robustness/label_scenario_summary.csv,,cd45_rotated
+scenario.severity.Macrophage.or_up.cd45_rotated,14.79,robustness/label_scenario_summary.csv,Haldane,cd45_rotated
+scenario.severity.Macrophage.or_up_ci95.cd45_rotated,8.74-25.01,robustness/label_scenario_summary.csv,Woolf,cd45_rotated
+scenario.severity.Macrophage.or_up_null_p.cd45_rotated,0.001,robustness/label_scenario_summary.csv,matched null,cd45_rotated
+scenario.severity.Macrophage.n_down.cd45_rotated,9,robustness/label_scenario_summary.csv,,cd45_rotated
+scenario.severity.Macrophage.or_down.cd45_rotated,9.21,robustness/label_scenario_summary.csv,Haldane,cd45_rotated
+scenario.severity.Macrophage.or_down_ci95.cd45_rotated,4.29-19.77,robustness/label_scenario_summary.csv,Woolf,cd45_rotated
+scenario.severity.Macrophage.or_down_null_p.cd45_rotated,0.028,robustness/label_scenario_summary.csv,matched null,cd45_rotated
+scenario.implant_vs_saline.n_genes.cd45_rotated,98,robustness/label_scenario_summary.csv,,cd45_rotated
+scenario.pseudobulk.PCL_vs_Saline.n_padj_lt_0.05.cd45_rotated,450,robustness/label_scenario_summary.csv,,cd45_rotated
+scenario.pseudobulk.ECM_vs_Saline.n_padj_lt_0.05.cd45_rotated,57,robustness/label_scenario_summary.csv,,cd45_rotated
+scenario.pseudobulk.ECM_vs_PCL.n_padj_lt_0.05.cd45_rotated,213,robustness/label_scenario_summary.csv,,cd45_rotated
+scenario.severity.Macrophage.n_reference_genes_kept.cd45_rotated,37 of 37,robustness/label_scenario_summary.csv,reference = as_deposited severity genes,cd45_rotated
+scenario.severity.Macrophage.n_up.sorted_rotated,10,robustness/label_scenario_summary.csv,,sorted_rotated
+scenario.severity.Macrophage.or_up.sorted_rotated,7.04,robustness/label_scenario_summary.csv,Haldane,sorted_rotated
+scenario.severity.Macrophage.or_up_ci95.sorted_rotated,3.5-14.14,robustness/label_scenario_summary.csv,Woolf,sorted_rotated
+scenario.severity.Macrophage.or_up_null_p.sorted_rotated,0.011,robustness/label_scenario_summary.csv,matched null,sorted_rotated
+scenario.severity.Macrophage.n_down.sorted_rotated,2,robustness/label_scenario_summary.csv,,sorted_rotated
+scenario.severity.Macrophage.or_down.sorted_rotated,1.25,robustness/label_scenario_summary.csv,Haldane,sorted_rotated
+scenario.severity.Macrophage.or_down_ci95.sorted_rotated,0.34-4.57,robustness/label_scenario_summary.csv,Woolf,sorted_rotated
+scenario.severity.Macrophage.or_down_null_p.sorted_rotated,0.9021,robustness/label_scenario_summary.csv,matched null,sorted_rotated
+scenario.implant_vs_saline.n_genes.sorted_rotated,154,robustness/label_scenario_summary.csv,,sorted_rotated
+scenario.pseudobulk.PCL_vs_Saline.n_padj_lt_0.05.sorted_rotated,213,robustness/label_scenario_summary.csv,,sorted_rotated
+scenario.pseudobulk.ECM_vs_Saline.n_padj_lt_0.05.sorted_rotated,446,robustness/label_scenario_summary.csv,,sorted_rotated
+scenario.pseudobulk.ECM_vs_PCL.n_padj_lt_0.05.sorted_rotated,57,robustness/label_scenario_summary.csv,,sorted_rotated
+scenario.severity.Macrophage.n_reference_genes_kept.sorted_rotated,2 of 37,robustness/label_scenario_summary.csv,reference = as_deposited severity genes,sorted_rotated
+qc.contaminant_source.Macrophage_sorted.anchors_dropped,none,robustness/contaminant_source_fraction.csv,anchor markers that are severity genes under this scenario,as_deposited
+qc.contaminant_source.GSE227908.anchors_dropped,none,robustness/contaminant_source_fraction.csv,anchor markers that are severity genes under this scenario,as_deposited
+qc.contaminant_source.Macrophage_sorted.anchors_dropped.cd45_rotated,none,robustness/contaminant_source_fraction.csv,anchor markers that are severity genes under this scenario,cd45_rotated
+qc.contaminant_source.GSE227908.anchors_dropped.cd45_rotated,none,robustness/contaminant_source_fraction.csv,anchor markers that are severity genes under this scenario,cd45_rotated
+qc.contaminant_source.Macrophage_sorted.anchors_dropped.sorted_rotated,none,robustness/contaminant_source_fraction.csv,anchor markers that are severity genes under this scenario,sorted_rotated
+qc.contaminant_source.GSE227908.anchors_dropped.sorted_rotated,none,robustness/contaminant_source_fraction.csv,anchor markers that are severity genes under this scenario,sorted_rotated
+fib_label_audit.Fibroblast_sorted_6wk.rank_as_deposited,1 of 6,robustness/fibroblast_label_permutation_audit.csv,,scenario_independent
+fib_label_audit.Fibroblast_sorted_6wk.rho_as_deposited,0.4473,robustness/fibroblast_label_permutation_audit.csv,,scenario_independent
+fib_label_audit.Fibroblast_sorted_6wk.best_mapping,"ECM->ECM, PCL->PCL, Saline->Saline",robustness/fibroblast_label_permutation_audit.csv,,scenario_independent
+mural.Fibroblast_sorted.n_fibroblast_to_mural,336,robustness/mural_reassignment.csv,,scenario_independent
+mural.Fibroblast_sorted.n_mural,336,robustness/mural_reassignment.csv,,scenario_independent
+mural.Macrophage_sorted.n_fibroblast_to_mural,0,robustness/mural_reassignment.csv,,scenario_independent
+mural.Macrophage_sorted.n_mural,0,robustness/mural_reassignment.csv,,scenario_independent
+mural.CD45_young.n_fibroblast_to_mural,0,robustness/mural_reassignment.csv,,scenario_independent
+mural.CD45_young.n_mural,0,robustness/mural_reassignment.csv,,scenario_independent
+mural.CD45_old.n_fibroblast_to_mural,69,robustness/mural_reassignment.csv,,scenario_independent
+mural.CD45_old.n_mural,69,robustness/mural_reassignment.csv,,scenario_independent
+mural.Fibroblast_sorted_6wk.n_fibroblast_to_mural,349,robustness/mural_reassignment.csv,,scenario_independent
+mural.Fibroblast_sorted_6wk.n_mural,349,robustness/mural_reassignment.csv,,scenario_independent
+mural.GSE203099.n_fibroblast_to_mural,0,robustness/mural_reassignment.csv,,scenario_independent
+mural.GSE203099.n_mural,0,robustness/mural_reassignment.csv,,scenario_independent
+mural.GSE227908.n_fibroblast_to_mural,0,robustness/mural_reassignment.csv,,scenario_independent
+mural.GSE227908.n_mural,0,robustness/mural_reassignment.csv,,scenario_independent
+mural.GSE227908_4wk.n_fibroblast_to_mural,0,robustness/mural_reassignment.csv,,scenario_independent
+mural.GSE227908_4wk.n_mural,0,robustness/mural_reassignment.csv,,scenario_independent
+annotation.no_s100a8a9_neutrophil.Macrophage_sorted.n_moved_in,0,robustness/annotation_reassignment.csv,into/out of Macrophage,as_deposited
+annotation.no_s100a8a9_neutrophil.Macrophage_sorted.n_moved_out,0,robustness/annotation_reassignment.csv,into/out of Macrophage,as_deposited
+annotation.no_s100a8a9_neutrophil.GSE227908.n_moved_in,178,robustness/annotation_reassignment.csv,into/out of Macrophage,as_deposited
+annotation.no_s100a8a9_neutrophil.GSE227908.n_moved_out,0,robustness/annotation_reassignment.csv,into/out of Macrophage,as_deposited
+annotation.no_s100a8a9_neutrophil.Macrophage_sorted.n_direction_kept,37 of 37,robustness/annotation_sensitivity_per_gene.csv,"severity genes, variant annotation",as_deposited
+annotation.no_s100a8a9_neutrophil.GSE227908.n_direction_kept,37 of 37,robustness/annotation_sensitivity_per_gene.csv,"severity genes, variant annotation",as_deposited
+provenance.GSE138027.outcome,diagonal_identical,provenance/provenance_summary.json,,scenario_independent
+provenance.GSE138027.ECM.identical_exact_shape,True,provenance/gse138027_identity.csv,GSE138027:1 vs GSM5350814,scenario_independent
+provenance.GSE138027.ECM.identical_modulo_zero_genes,True,provenance/gse138027_identity.csv,GSE138027:1 vs GSM5350814,scenario_independent
+provenance.GSE138027.ECM.identical_on_intersection,True,provenance/gse138027_identity.csv,GSE138027:1 vs GSM5350814,scenario_independent
+provenance.GSE138027.ECM.n_cells_intersect,2280,provenance/gse138027_identity.csv,GSE138027:1 vs GSM5350814,scenario_independent
+provenance.GSE138027.ECM.n_genes_intersect,13242,provenance/gse138027_identity.csv,GSE138027:1 vs GSM5350814,scenario_independent
+provenance.GSE138027.ECM.n_mismatch,0,provenance/gse138027_identity.csv,GSE138027:1 vs GSM5350814,scenario_independent
+provenance.GSE138027.ECM.nnz_a,4218490,provenance/gse138027_identity.csv,GSE138027:1 vs GSM5350814,scenario_independent
+provenance.GSE138027.ECM.total_umi_a,14586276,provenance/gse138027_identity.csv,GSE138027:1 vs GSM5350814,scenario_independent
+provenance.GSE138027.Saline.identical_exact_shape,True,provenance/gse138027_identity.csv,GSE138027:2 vs GSM5350816,scenario_independent
+provenance.GSE138027.Saline.identical_modulo_zero_genes,True,provenance/gse138027_identity.csv,GSE138027:2 vs GSM5350816,scenario_independent
+provenance.GSE138027.Saline.identical_on_intersection,True,provenance/gse138027_identity.csv,GSE138027:2 vs GSM5350816,scenario_independent
+provenance.GSE138027.Saline.n_cells_intersect,341,provenance/gse138027_identity.csv,GSE138027:2 vs GSM5350816,scenario_independent
+provenance.GSE138027.Saline.n_genes_intersect,13242,provenance/gse138027_identity.csv,GSE138027:2 vs GSM5350816,scenario_independent
+provenance.GSE138027.Saline.n_mismatch,0,provenance/gse138027_identity.csv,GSE138027:2 vs GSM5350816,scenario_independent
+provenance.GSE138027.Saline.nnz_a,581237,provenance/gse138027_identity.csv,GSE138027:2 vs GSM5350816,scenario_independent
+provenance.GSE138027.Saline.total_umi_a,1888343,provenance/gse138027_identity.csv,GSE138027:2 vs GSM5350816,scenario_independent
+provenance.GSE138027.PCL.identical_exact_shape,True,provenance/gse138027_identity.csv,GSE138027:3 vs GSM5350815,scenario_independent
+provenance.GSE138027.PCL.identical_modulo_zero_genes,True,provenance/gse138027_identity.csv,GSE138027:3 vs GSM5350815,scenario_independent
+provenance.GSE138027.PCL.identical_on_intersection,True,provenance/gse138027_identity.csv,GSE138027:3 vs GSM5350815,scenario_independent
+provenance.GSE138027.PCL.n_cells_intersect,1753,provenance/gse138027_identity.csv,GSE138027:3 vs GSM5350815,scenario_independent
+provenance.GSE138027.PCL.n_genes_intersect,13242,provenance/gse138027_identity.csv,GSE138027:3 vs GSM5350815,scenario_independent
+provenance.GSE138027.PCL.n_mismatch,0,provenance/gse138027_identity.csv,GSE138027:3 vs GSM5350815,scenario_independent
+provenance.GSE138027.PCL.nnz_a,3460912,provenance/gse138027_identity.csv,GSE138027:3 vs GSM5350815,scenario_independent
+provenance.GSE138027.PCL.total_umi_a,11006118,provenance/gse138027_identity.csv,GSE138027:3 vs GSM5350815,scenario_independent
+provenance.GSE138027.n_identical_pairs,3,provenance/gse138027_identity.csv,identical_modulo_zero_genes over all 9 pairs,scenario_independent
+age_audit.CD45_old.ECM.geo_age,104 wk,provenance/age_audit.csv,GSM5350798,scenario_independent
+age_audit.CD45_old.ECM.n_cells_pre_qc,1049,provenance/age_audit.csv,GSM5350798,scenario_independent
+age_audit.CD45_old.ECM.n_cells_post_qc,974,provenance/age_audit.csv,GSM5350798,scenario_independent
+age_audit.CD45_old.ECM.table2_cells,768.0,provenance/age_audit.csv,GSM5350798,scenario_independent
+age_audit.CD45_old.ECM.table5_cells,977.0,provenance/age_audit.csv,GSM5350798,scenario_independent
+age_audit.CD45_old.ECM.table2_le_pre_qc,True,provenance/age_audit.csv,GSM5350798,scenario_independent
+age_audit.CD45_old.ECM.table5_le_pre_qc,True,provenance/age_audit.csv,GSM5350798,scenario_independent
+age_audit.CD45_old.ECM.classification,matches_both,provenance/age_audit.csv,GSM5350798,scenario_independent
+age_audit.CD45_old.PCL.geo_age,104 wk,provenance/age_audit.csv,GSM5350799,scenario_independent
+age_audit.CD45_old.PCL.n_cells_pre_qc,2514,provenance/age_audit.csv,GSM5350799,scenario_independent
+age_audit.CD45_old.PCL.n_cells_post_qc,2372,provenance/age_audit.csv,GSM5350799,scenario_independent
+age_audit.CD45_old.PCL.table2_cells,2423.0,provenance/age_audit.csv,GSM5350799,scenario_independent
+age_audit.CD45_old.PCL.table5_cells,2411.0,provenance/age_audit.csv,GSM5350799,scenario_independent
+age_audit.CD45_old.PCL.table2_le_pre_qc,True,provenance/age_audit.csv,GSM5350799,scenario_independent
+age_audit.CD45_old.PCL.table5_le_pre_qc,True,provenance/age_audit.csv,GSM5350799,scenario_independent
+age_audit.CD45_old.PCL.classification,matches_both,provenance/age_audit.csv,GSM5350799,scenario_independent
+age_audit.CD45_old.Saline.geo_age,104 wk,provenance/age_audit.csv,GSM5350800,scenario_independent
+age_audit.CD45_old.Saline.n_cells_pre_qc,3738,provenance/age_audit.csv,GSM5350800,scenario_independent
+age_audit.CD45_old.Saline.n_cells_post_qc,3307,provenance/age_audit.csv,GSM5350800,scenario_independent
+age_audit.CD45_old.Saline.table2_cells,1900.0,provenance/age_audit.csv,GSM5350800,scenario_independent
+age_audit.CD45_old.Saline.table5_cells,3607.0,provenance/age_audit.csv,GSM5350800,scenario_independent
+age_audit.CD45_old.Saline.table2_le_pre_qc,True,provenance/age_audit.csv,GSM5350800,scenario_independent
+age_audit.CD45_old.Saline.table5_le_pre_qc,True,provenance/age_audit.csv,GSM5350800,scenario_independent
+age_audit.CD45_old.Saline.classification,matches_both,provenance/age_audit.csv,GSM5350800,scenario_independent
+age_audit.CD45_old.Naive.geo_age,104 wk,provenance/age_audit.csv,GSM5350801,scenario_independent
+age_audit.CD45_old.Naive.n_cells_pre_qc,4272,provenance/age_audit.csv,GSM5350801,scenario_independent
+age_audit.CD45_old.Naive.n_cells_post_qc,4131,provenance/age_audit.csv,GSM5350801,scenario_independent
+age_audit.CD45_old.Naive.table2_cells,4202.0,provenance/age_audit.csv,GSM5350801,scenario_independent
+age_audit.CD45_old.Naive.table5_cells,4165.0,provenance/age_audit.csv,GSM5350801,scenario_independent
+age_audit.CD45_old.Naive.table2_le_pre_qc,True,provenance/age_audit.csv,GSM5350801,scenario_independent
+age_audit.CD45_old.Naive.table5_le_pre_qc,True,provenance/age_audit.csv,GSM5350801,scenario_independent
+age_audit.CD45_old.Naive.classification,matches_both,provenance/age_audit.csv,GSM5350801,scenario_independent
+age_audit.CD45_young.ECM.geo_age,6wk,provenance/age_audit.csv,GSM5350802,scenario_independent
+age_audit.CD45_young.ECM.n_cells_pre_qc,904,provenance/age_audit.csv,GSM5350802,scenario_independent
+age_audit.CD45_young.ECM.n_cells_post_qc,745,provenance/age_audit.csv,GSM5350802,scenario_independent
+age_audit.CD45_young.ECM.table2_cells,977.0,provenance/age_audit.csv,GSM5350802,scenario_independent
+age_audit.CD45_young.ECM.table5_cells,768.0,provenance/age_audit.csv,GSM5350802,scenario_independent
+age_audit.CD45_young.ECM.table2_le_pre_qc,False,provenance/age_audit.csv,GSM5350802,scenario_independent
+age_audit.CD45_young.ECM.table5_le_pre_qc,True,provenance/age_audit.csv,GSM5350802,scenario_independent
+age_audit.CD45_young.ECM.classification,matches_table5_only,provenance/age_audit.csv,GSM5350802,scenario_independent
+age_audit.CD45_young.PCL.geo_age,6wk,provenance/age_audit.csv,GSM5350803,scenario_independent
+age_audit.CD45_young.PCL.n_cells_pre_qc,2553,provenance/age_audit.csv,GSM5350803,scenario_independent
+age_audit.CD45_young.PCL.n_cells_post_qc,2390,provenance/age_audit.csv,GSM5350803,scenario_independent
+age_audit.CD45_young.PCL.table2_cells,2411.0,provenance/age_audit.csv,GSM5350803,scenario_independent
+age_audit.CD45_young.PCL.table5_cells,2423.0,provenance/age_audit.csv,GSM5350803,scenario_independent
+age_audit.CD45_young.PCL.table2_le_pre_qc,True,provenance/age_audit.csv,GSM5350803,scenario_independent
+age_audit.CD45_young.PCL.table5_le_pre_qc,True,provenance/age_audit.csv,GSM5350803,scenario_independent
+age_audit.CD45_young.PCL.classification,matches_both,provenance/age_audit.csv,GSM5350803,scenario_independent
+age_audit.CD45_young.Saline.geo_age,6wk,provenance/age_audit.csv,GSM5350804,scenario_independent
+age_audit.CD45_young.Saline.n_cells_pre_qc,2047,provenance/age_audit.csv,GSM5350804,scenario_independent
+age_audit.CD45_young.Saline.n_cells_post_qc,1737,provenance/age_audit.csv,GSM5350804,scenario_independent
+age_audit.CD45_young.Saline.table2_cells,3607.0,provenance/age_audit.csv,GSM5350804,scenario_independent
+age_audit.CD45_young.Saline.table5_cells,1909.0,provenance/age_audit.csv,GSM5350804,scenario_independent
+age_audit.CD45_young.Saline.table2_le_pre_qc,False,provenance/age_audit.csv,GSM5350804,scenario_independent
+age_audit.CD45_young.Saline.table5_le_pre_qc,True,provenance/age_audit.csv,GSM5350804,scenario_independent
+age_audit.CD45_young.Saline.classification,matches_table5_only,provenance/age_audit.csv,GSM5350804,scenario_independent
+age_audit.CD45_young.Naive.geo_age,6wk,provenance/age_audit.csv,GSM5350805,scenario_independent
+age_audit.CD45_young.Naive.n_cells_pre_qc,4409,provenance/age_audit.csv,GSM5350805,scenario_independent
+age_audit.CD45_young.Naive.n_cells_post_qc,4165,provenance/age_audit.csv,GSM5350805,scenario_independent
+age_audit.CD45_young.Naive.table2_cells,4165.0,provenance/age_audit.csv,GSM5350805,scenario_independent
+age_audit.CD45_young.Naive.table5_cells,4201.0,provenance/age_audit.csv,GSM5350805,scenario_independent
+age_audit.CD45_young.Naive.table2_le_pre_qc,True,provenance/age_audit.csv,GSM5350805,scenario_independent
+age_audit.CD45_young.Naive.table5_le_pre_qc,True,provenance/age_audit.csv,GSM5350805,scenario_independent
+age_audit.CD45_young.Naive.classification,matches_both,provenance/age_audit.csv,GSM5350805,scenario_independent
+age_audit.table2_vs_table5.ECM,reversed,provenance/age_audit.csv,GSM5350798 vs GSM5350802,scenario_independent
+age_audit.table2_vs_table5.PCL,reversed,provenance/age_audit.csv,GSM5350799 vs GSM5350803,scenario_independent
+age_audit.table2_vs_table5.Saline,partially_reversed,provenance/age_audit.csv,GSM5350800 vs GSM5350804,scenario_independent
+age_audit.table2_vs_table5.Naive,partially_reversed,provenance/age_audit.csv,GSM5350801 vs GSM5350805,scenario_independent
+age_audit.table2_vs_table5.overall,partial_reversal,provenance/provenance_summary.json,per-condition relations,scenario_independent
+naive_audit.anchor.CD45_young.closest,PCL,provenance/naive_anchor_audit.csv,primary,scenario_independent
+naive_audit.anchor.CD45_young.matches_expectation,False,provenance/naive_anchor_audit.csv,primary,scenario_independent
+naive_audit.anchor.CD45_young.n_gated,2617,provenance/naive_anchor_audit.csv,primary,scenario_independent
+naive_audit.anchor.CD45_young.low_power,False,provenance/naive_anchor_audit.csv,primary,scenario_independent
+naive_audit.anchor.CD45_young.PCL.rank,1,provenance/naive_anchor_audit.csv,primary; rmsd_log_cpm,scenario_independent
+naive_audit.anchor.CD45_young.Saline.rank,2,provenance/naive_anchor_audit.csv,primary; rmsd_log_cpm,scenario_independent
+naive_audit.anchor.CD45_young.ECM.rank,3,provenance/naive_anchor_audit.csv,primary; rmsd_log_cpm,scenario_independent
+naive_audit.anchor.CD45_old.closest,Saline,provenance/naive_anchor_audit.csv,primary,scenario_independent
+naive_audit.anchor.CD45_old.matches_expectation,True,provenance/naive_anchor_audit.csv,primary,scenario_independent
+naive_audit.anchor.CD45_old.n_gated,1309,provenance/naive_anchor_audit.csv,primary,scenario_independent
+naive_audit.anchor.CD45_old.low_power,False,provenance/naive_anchor_audit.csv,primary,scenario_independent
+naive_audit.anchor.CD45_old.Saline.rank,1,provenance/naive_anchor_audit.csv,primary; rmsd_log_cpm,scenario_independent
+naive_audit.anchor.CD45_old.PCL.rank,2,provenance/naive_anchor_audit.csv,primary; rmsd_log_cpm,scenario_independent
+naive_audit.anchor.CD45_old.ECM.rank,3,provenance/naive_anchor_audit.csv,primary; rmsd_log_cpm,scenario_independent
+naive_audit.anchor.Fibroblast_sorted.closest,ECM,provenance/naive_anchor_audit.csv,diagnostic,scenario_independent
+naive_audit.anchor.Fibroblast_sorted.matches_expectation,False,provenance/naive_anchor_audit.csv,diagnostic,scenario_independent
+naive_audit.anchor.Fibroblast_sorted.n_gated,1576,provenance/naive_anchor_audit.csv,diagnostic,scenario_independent
+naive_audit.anchor.Fibroblast_sorted.low_power,False,provenance/naive_anchor_audit.csv,diagnostic,scenario_independent
+naive_audit.anchor.Fibroblast_sorted.ECM.rank,1,provenance/naive_anchor_audit.csv,diagnostic; rmsd_log_cpm,scenario_independent
+naive_audit.anchor.Fibroblast_sorted.PCL.rank,2,provenance/naive_anchor_audit.csv,diagnostic; rmsd_log_cpm,scenario_independent
+naive_audit.anchor.Fibroblast_sorted.Saline.rank,3,provenance/naive_anchor_audit.csv,diagnostic; rmsd_log_cpm,scenario_independent
+naive_audit.anchor.Fibroblast_sorted_6wk.closest,Saline,provenance/naive_anchor_audit.csv,diagnostic,scenario_independent
+naive_audit.anchor.Fibroblast_sorted_6wk.matches_expectation,True,provenance/naive_anchor_audit.csv,diagnostic,scenario_independent
+naive_audit.anchor.Fibroblast_sorted_6wk.n_gated,1858,provenance/naive_anchor_audit.csv,diagnostic,scenario_independent
+naive_audit.anchor.Fibroblast_sorted_6wk.low_power,False,provenance/naive_anchor_audit.csv,diagnostic,scenario_independent
+naive_audit.anchor.Fibroblast_sorted_6wk.Saline.rank,1,provenance/naive_anchor_audit.csv,diagnostic; rmsd_log_cpm,scenario_independent
+naive_audit.anchor.Fibroblast_sorted_6wk.ECM.rank,2,provenance/naive_anchor_audit.csv,diagnostic; rmsd_log_cpm,scenario_independent
+naive_audit.anchor.Fibroblast_sorted_6wk.PCL.rank,3,provenance/naive_anchor_audit.csv,diagnostic; rmsd_log_cpm,scenario_independent
+naive_audit.injection.CD45_young.rank1,"ECM->Naive, PCL->Saline, Saline->PCL",provenance/naive_injection_audit.csv,subset centring (primary),scenario_independent
+naive_audit.injection.CD45_young.rank1_rho,0.3409,provenance/naive_injection_audit.csv,subset centring (primary),scenario_independent
+naive_audit.injection.CD45_young.n_tied_rank1,1,provenance/naive_injection_audit.csv,subset centring (primary),scenario_independent
+naive_audit.injection.CD45_young.identity_rank,22 of 24,provenance/naive_injection_audit.csv,subset centring (primary),scenario_independent
+naive_audit.injection.CD45_old.rank1,"ECM->Naive, PCL->Saline, Saline->PCL",provenance/naive_injection_audit.csv,subset centring (primary),scenario_independent
+naive_audit.injection.CD45_old.rank1_rho,0.4626,provenance/naive_injection_audit.csv,subset centring (primary),scenario_independent
+naive_audit.injection.CD45_old.n_tied_rank1,1,provenance/naive_injection_audit.csv,subset centring (primary),scenario_independent
+naive_audit.injection.CD45_old.identity_rank,19 of 24,provenance/naive_injection_audit.csv,subset centring (primary),scenario_independent
+naive_audit.young_old.rank1,"ECM->PCL, PCL->ECM, Saline->Saline, Naive->Naive",provenance/cd45_young_old_permutation_audit.csv,4-library centring,scenario_independent
+naive_audit.young_old.rank1_rho,0.2192,provenance/cd45_young_old_permutation_audit.csv,4-library centring,scenario_independent
+naive_audit.young_old.n_tied_rank1,1,provenance/cd45_young_old_permutation_audit.csv,4-library centring,scenario_independent
+naive_audit.young_old.identity_rank,9 of 24,provenance/cd45_young_old_permutation_audit.csv,4-library centring,scenario_independent
+naive_audit.existing_audit_reproduced,True,provenance/provenance_summary.json,"naive-free subset-centred P(4,3) rows == six-permutation audit",scenario_independent

@@ -1,0 +1,23 @@
+dataset,library,condition,n_cells,target_cell_type,n_target_reference,n_target_variant,n_moved_in,n_moved_out,moved_in_from,moved_out_to,n_fibroblast_to_mural,n_mural,label_scenario
+Fibroblast_sorted,GSM5350806,ECM,1924,Fibroblast,1834,1728,0,106,,Mural:106,106,106,scenario_independent
+Fibroblast_sorted,GSM5350807,PCL,1651,Fibroblast,1564,1441,0,123,,Mural:123,123,123,scenario_independent
+Fibroblast_sorted,GSM5350808,Saline,2033,Fibroblast,1880,1773,0,107,,Mural:107,107,107,scenario_independent
+Macrophage_sorted,GSM5350814,ECM,2274,Fibroblast,0,0,0,0,,,0,0,scenario_independent
+Macrophage_sorted,GSM5350815,PCL,1749,Fibroblast,0,0,0,0,,,0,0,scenario_independent
+Macrophage_sorted,GSM5350816,Saline,327,Fibroblast,0,0,0,0,,,0,0,scenario_independent
+CD45_young,GSM5350802,ECM,745,Fibroblast,408,408,0,0,,,0,0,scenario_independent
+CD45_young,GSM5350803,PCL,2390,Fibroblast,637,637,0,0,,,0,0,scenario_independent
+CD45_young,GSM5350804,Saline,1737,Fibroblast,278,278,0,0,,,0,0,scenario_independent
+CD45_old,GSM5350798,ECM,974,Fibroblast,364,356,0,8,,Mural:8,8,8,scenario_independent
+CD45_old,GSM5350799,PCL,2372,Fibroblast,1073,1045,0,28,,Mural:28,28,28,scenario_independent
+CD45_old,GSM5350800,Saline,3307,Fibroblast,742,709,0,33,,Mural:33,33,33,scenario_independent
+Fibroblast_sorted_6wk,GSM5350810,ECM,2549,Fibroblast,2485,2424,0,61,,Mural:61,61,61,scenario_independent
+Fibroblast_sorted_6wk,GSM5350811,PCL,3519,Fibroblast,3486,3264,0,222,,Mural:222,222,222,scenario_independent
+Fibroblast_sorted_6wk,GSM5350812,Saline,2224,Fibroblast,2104,2038,0,66,,Mural:66,66,66,scenario_independent
+GSE203099,Control,Control,9009,Fibroblast,4,4,0,0,,,0,0,scenario_independent
+GSE203099,Silk_2 wks,Silk,10148,Fibroblast,942,942,0,0,,,0,0,scenario_independent
+GSE203099,Sponge_2 wks,Sponge,12206,Fibroblast,2424,2424,0,0,,,0,0,scenario_independent
+GSE227908,GSM7110608_C,Standard,13835,Fibroblast,4294,4294,0,0,,,0,0,scenario_independent
+GSE227908,GSM7110610_M,MechStim,10954,Fibroblast,2804,2804,0,0,,,0,0,scenario_independent
+GSE227908_4wk,GSM7110609,Standard,8173,Fibroblast,3534,3534,0,0,,,0,0,scenario_independent
+GSE227908_4wk,GSM7110611,MechStim,7694,Fibroblast,408,408,0,0,,,0,0,scenario_independent

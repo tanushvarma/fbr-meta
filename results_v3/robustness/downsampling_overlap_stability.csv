@@ -1,0 +1,9 @@
+analysis,retention_estimator,n_baseline,median_retention_rate,n_retained_ge_80pct,n_retained_100pct,median_frac_same_sign,label_scenario
+fibroblast_persistent_PCL_vs_Saline,min_over_datasets_of_marginal_frequency,112,1.0,94,82,1.0,scenario_independent
+fibroblast_persistent_ECM_vs_Saline,min_over_datasets_of_marginal_frequency,39,1.0,36,33,1.0,scenario_independent
+severity_mac_up,min_over_datasets_of_marginal_frequency,28,1.0,28,27,1.0,as_deposited
+severity_mac_down,min_over_datasets_of_marginal_frequency,9,1.0,9,9,1.0,as_deposited
+severity_mac_up,min_over_datasets_of_marginal_frequency,28,1.0,28,27,1.0,cd45_rotated
+severity_mac_down,min_over_datasets_of_marginal_frequency,9,1.0,9,9,1.0,cd45_rotated
+severity_mac_up,min_over_datasets_of_marginal_frequency,10,1.0,9,6,1.0,sorted_rotated
+severity_mac_down,min_over_datasets_of_marginal_frequency,2,0.6,1,0,1.0,sorted_rotated

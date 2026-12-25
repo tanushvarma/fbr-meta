@@ -1,0 +1,42 @@
+{
+  "gse138027_outcome": "diagonal_identical",
+  "tables_age_relation": "partial_reversal",
+  "existing_six_permutation_audit_reproduced": true,
+  "inputs_pinned": true,
+  "run_id": "54dfe0b90735400bbd72c774d1335818",
+  "config_sha256": "082080397d192eba1ea7e01f68ec66140295aa40148e0280298c1bd770d7117c",
+  "naive_expectation": "Saline",
+  "gene_universe": {
+    "macrophage_label_audit_genes": 10823,
+    "cd45_young_old_genes": 14645,
+    "pseudobulk_genes_any_library": 19666
+  },
+  "cache_key": "eacccfba5894abe0da52dfbaa5704d539845d0d0760e16778b5c16450e511f1a",
+  "cache_schema_version": 2,
+  "input_sha256": {
+    "GSE175889/GSM5350798_CD45e_old_1wk_ECM_counts.csv.gz": "3833cabe2c6332708fb103490e514d97633b1270813e204aa2b6a5edb773470e",
+    "GSE175889/GSM5350799_CD45e_old_1wk_PCL_counts.csv.gz": "74cb7f2c41fb215ee1682cee40a52f642596dbc2f45d9d6c8cd8a7e379e4e2c6",
+    "GSE175889/GSM5350800_CD45e_old_1wk_Saline_counts.csv.gz": "b3645f466cb2dd4fd6ba3a0358fe77ee715d4dd17d1385ca804e3852516e8a7f",
+    "GSE175889/GSM5350801_CD45e_old_1wk_Naive_counts.csv.gz": "e364adb04a23d13d0c38444efcfffd92d08d0d6c3495c00998f013ff9b324cf2",
+    "GSE175889/GSM5350802_CD45e_young_1wk_ECM_counts.csv.gz": "cf2cf38d41d1cd4295b7492df868960977ec1b245f34de4e3187f98fa2039cba",
+    "GSE175889/GSM5350803_CD45e_young_1wk_PCL_counts.csv.gz": "872465ff32ee4d0b496a4381c317da504f3eda88698d719590bce58d1a1e7bbe",
+    "GSE175889/GSM5350804_CD45e_young_1wk_Saline_counts.csv.gz": "50c94c6492156f385b25da0b6ca835a98b97bcb0c9672e5d098b9c681bc9280d",
+    "GSE175889/GSM5350805_CD45e_young_1wk_Naive_counts.csv.gz": "74aff7443f0a26c163d35ed522567f34964f43c7f68047148f42dfe676a376e6",
+    "GSE175889/GSM5350806_Fibroblast_young_1wk_ECM_counts.csv.gz": "0cce0bc16626f439ce1ca72d830e8acf852a65d9ce9435f9aff4cc5a0cc8b79e",
+    "GSE175889/GSM5350807_Fibroblast_young_1wk_PCL_counts.csv.gz": "7ea136208965eb4f646ff6dff35006ceffd7e2f0bd811411686138c2ef25cbd3",
+    "GSE175889/GSM5350808_Fibroblast_young_1wk_Saline_counts.csv.gz": "968ed2e0074349d705721558d3305a477e4ac6677b9de4b5149bc0e3c88bbe99",
+    "GSE175889/GSM5350809_Fibroblast_young_1wk_Naive_counts.csv.gz": "812955a1be6923196f1e7d312d0e3a2233df7d8052764ee907a33c8f4c19a2f5",
+    "GSE175889/GSM5350810_Fibroblast_young_6wk_ECM_counts.csv.gz": "66786f240281622499ce554c255d0ff0943a172b0ac5090e1ad8c8a72305efa3",
+    "GSE175889/GSM5350811_Fibroblast_young_6wk_PCL_counts.csv.gz": "90149b269f6c5148470b40987dd8b1f382dc9825a112966ba7c4c7c9518d129e",
+    "GSE175889/GSM5350812_Fibroblast_young_6wk_Saline_counts.csv.gz": "acb855473c42939b8139830fe53c842fa7e1e325398e569253904d1ffbe7333e",
+    "GSE175889/GSM5350813_Fibroblast_young_6wk_Naive_counts.csv.gz": "56fada2d49caaaa0cad48cc1eb1814a297a5fe8ef1e90f1a55a900e43c6e0873",
+    "GSE175889/GSM5350814_Macrophage_young_1wk_ECM_counts.csv.gz": "5abacf4494f8268ca0339d1a4d836984fd98c777e3d8755a05517a57a044628e",
+    "GSE175889/GSM5350815_Macrophage_young_1wk_PCL_counts.csv.gz": "4d891c8cf9542574d2f3bb5e87bad904aa3445baf7432791188ccc06c84f7f07",
+    "GSE175889/GSM5350816_Macrophage_young_1wk_Saline_counts.csv.gz": "c05d498cff04ef89afbae18eb5e9b8864bd91ba5581b56b1697a6e114e4cbac2",
+    "provenance/GSE138027/GSE138027_counts.csv.gz": "1f899e72f470a0afb8cca75bde90d783c16085c148912120032e54981f126e59",
+    "provenance/GSE138027/GSE138027_metas.csv.gz": "c5a10dbf365b26f312ea91fff010b22de3614210291ea05fb834fd7840146834",
+    "provenance/GSE175889_soft/GSE175889_family.soft.gz": "b9e6f1aaa402ebdb1e6939532c86e21199062e88a7c1144ae4271a922ba03308",
+    "provenance/cherry2021/NIHMS1718425-supplement-Supplementary_Table_2.xlsx": "dbeb327fa11b120afcf85e2472861b7d8c90f5665ecb267b78e61b0f2f7b4aa6",
+    "provenance/cherry2021/NIHMS1718425-supplement-Supplementary_Table_5.csv": "5e1230ae4e9e4aa5625b3b9efb4dbe951d59f99febab745c24efc0553da1afcb"
+  }
+}

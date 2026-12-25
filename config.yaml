@@ -1,0 +1,239 @@
+seed: 0
+
+gene_sets:
+  hallmark: data/gene_sets/h.all.v7.0.symbols.gmt
+  hcop_mouse: data/gene_sets/human_mouse_hcop_fifteen_column.txt.gz
+
+qc:
+  min_genes: 200
+  max_pct_mt: 20.0
+  min_cells_gene: 10
+  n_top_hvg: 2000
+  n_pcs: 30
+  n_neighbors: 15
+  leiden_resolution: 1.0
+
+de:
+  min_cells_per_group: 20
+  min_pct_expr: 0.10
+  padj_cut: 0.05
+  lfc_cut: 0.5
+  pseudocount_cp10k: 1.0
+  top_n_tracker: 50
+
+robustness:
+  # Macrophage cells scoring above each cutoff on the independent monocyte filter are dropped and DE is rerun.
+  monocyte_thresholds: [0.0, 0.25, 0.5]
+  # Non-overlapping classical monocyte panel excluding all 37 candidate macrophage severity genes
+  # (specifically omitting Ccr2, Plac8, S100a8, S100a9 from the filter to avoid circularity).
+  monocyte_filter_independent: [Ly6c2, Sell, F13a1, Vcan, Cd14, Ms4a6c]
+  # Equal-cell downsampling repeats for DE and overlap stability checks.
+  downsampling_repeats: 30
+  # Fibroblast 1-wk vs 6-wk contrasts re-tested at one shared equal-cell target per contrast
+  # (min of the two time points' min(n_group, n_ref)); name must equal <group>_vs_<ref>.
+  downsampling_contrasts:
+    - { name: PCL_vs_Saline, group: PCL, ref: Saline }
+    - { name: ECM_vs_Saline, group: ECM, ref: Saline }
+  # Expression- and detection-matched random gene-set null draws for cross-study overlap ORs.
+  or_null_draws: 1000
+  # Detection-rate strata for that null: min(max_bins, n_shared_genes // min_genes_per_bin) quantile bins.
+  or_null_strata: { max_bins: 10, min_genes_per_bin: 50 }
+  # Scrublet on each FULL physical library (all annotated cells, before cell-type subsetting). Calls are the top
+  # round(r * m * n) cells by score, r = rate_per_1000_cells * n / 1000 (10x loading guidance), m in
+  # rate_multipliers. A library is "indeterminate" (no calls) when P(simulated score > observed
+  # observed_quantile-quantile) - (1 - observed_quantile) < min_sim_excess: scores do not separate doublets.
+  scrublet:
+    min_cells: 30
+    rate_per_1000_cells: 0.008
+    rate_multipliers: [0.5, 1.0, 2.0]
+    headline_multiplier: 1.0
+    n_prin_comps: 30
+    indeterminate_rule: { observed_quantile: 0.90, min_sim_excess: 0.15 }
+  # Contaminant-Source Sensitivity Bound (ADR-0011): no empty droplets on GEO, so instead of ambient correction,
+  # subtract a neutrophil source profile at each tipping_grid fraction and see where severity genes lose direction.
+  # anchor_markers estimate each library's plausible fraction; they must be disjoint from the severity genes
+  # (Lcn2/Chil3 excluded: macrophage-expressed). A library uses its own source cells if it has >= min_source_cells,
+  # else the dataset's pooled source cells ("borrowed"), else none ("unavailable").
+  contaminant_source:
+    source_cell_type: Neutrophil
+    anchor_markers: [Retnlg, Ngp, Camp, Ltf, Csf3r, Cxcr2, Mmp8]
+    min_source_cells: 20
+    # Anchors that are severity genes under a Label Scenario are dropped for that scenario (recorded as
+    # anchors_dropped); the run aborts only if fewer than min_anchors remain.
+    min_anchors: 3
+    tipping_grid: [0.0, 0.01, 0.02, 0.05, 0.10, 0.15, 0.20]
+    modes: [symmetric, more_fibrotic_only]
+    # Source-profile sensitivity: resamples keeping keep_fraction of each source cell set (without replacement).
+    leave_cells_out: { n_resamples: 10, keep_fraction: 0.5 }
+  # Annotation sensitivity: re-annotate the severity-axis datasets with these marker panels replaced and recompute
+  # Macrophage membership and severity-gene effects (primary Label Scenario only). The variant drops S100a8/S100a9
+  # (severity genes) from the Neutrophil panel, so severity-gene-high cells are not pushed out of Macrophage.
+  annotation_variants:
+    no_s100a8a9_neutrophil:
+      Neutrophil: [Retnlg, Csf3r, Cxcr2, Ngp, Camp, Ltf]
+  # Second, independent GSE227908 pair (4 weeks). Checks whether severity-axis genes hold; it is NOT added to the
+  # axis, so GSE227908 is never counted twice. Condition keys are bare GSM accessions resolved inside the tar.
+  severity_replicate:
+    name: GSE227908_4wk
+    axis_study: GSE227908
+    loader: 10x_tar
+    tar: GSE227908_RAW.tar
+    conditions: { GSM7110609: Standard, GSM7110611: MechStim }
+    contrasts:
+      Macrophage: [[MechStim, Standard]]
+      Fibroblast: [[MechStim, Standard]]
+
+pseudobulk:
+  # DESeq2 gene filter: keep genes with at least this many summed counts across pseudobulk samples.
+  min_total_counts: 10
+
+enrichment:
+  # HCOP human->mouse pairs must be supported by at least this many orthology databases (decoupler 1.9 rule).
+  hcop_min_evidence: 3
+
+decoupler:
+  # PROGENy: top-weighted target genes per pathway.
+  progeny_top: 500
+
+# Chil3 and Hp excluded from Monocyte markers (Chil3 is a Type 2 macrophage
+# marker; Hp is a general acute-phase inflammatory gene).
+markers:
+  Macrophage: [Adgre1, Cd68, Csf1r, C1qa, C1qb, Mrc1, Fcgr1, Ms4a7, Apoe]
+  Monocyte: [Ly6c2, Ccr2, Plac8, Sell, F13a1]
+  Dendritic: [Flt3, Cd209a, Xcr1, Ccr7, Itgax, Zbtb46]
+  Neutrophil: [S100a8, S100a9, Retnlg, Csf3r, Cxcr2]
+  T_NK: [Cd3e, Cd3d, Trbc2, Nkg7, Klrb1c, Ncr1]
+  B_cell: [Cd79a, Cd79b, Ms4a1, Cd19]
+  Fibroblast: [Col1a1, Col1a2, Col3a1, Pdgfra, Dcn, Lum]
+  Endothelial: [Pecam1, Cdh5, Kdr, Emcn]
+  # Pericytes / vascular smooth muscle; no Acta2 (it also marks myofibroblasts, which must stay Fibroblast).
+  Mural: [Rgs5, Kcnj8, Notch3, Myh11]
+  Muscle: [Pax7, Myod1, Des, Acta1, Myog, Ckm]
+
+programs:
+  mac_monocyte_like: [Ly6c2, Ccr2, Plac8, S100a8, S100a9]
+  mac_type17_response: [Il1b, Il6, Il23a, Cxcl1, Cxcl2, Cxcl5, Lcn2, Nos2, Ptgs2]
+  mac_ifn_type1: [Isg15, Ifit1, Ifit2, Ifit3, Irf7, Rsad2, Oasl1, Stat1]
+  mac_ifn_gamma: [Cxcl9, Cxcl10, Gbp2, Gbp5, Irf1]
+  mac_type2: [Mrc1, Retnla, Arg1, Mgl2, Clec10a, Cd163, Il4ra, Chil3]
+  mac_phagocytic: [Mertk, Axl, Cd36, Trem2, Marco, Msr1, Gas6, Lgals3, Cd68]
+  mac_resident: [Lyve1, Folr2, Timd4]
+  fib_tgfb_targets: [Tgfb1, Tgfbr1, Tgfbr2, Smad3, Smad7, Serpine1, Ccn2, Thbs1, Ltbp2]
+  fib_myofibroblast: [Acta2, Tagln, Postn, Cthrc1, Col1a1, Col1a2, Col3a1, Col5a1, Fn1, Lox, Loxl2]
+  fib_myc_targets: [Myc, Npm1, Ncl, Nop56, Ldha, Odc1, Eif4a1]
+  fib_cell_cycle: [Mki67, Top2a, Ccnb1, Pcna, Mcm6, Ube2c]
+  fib_remodeling: [Mmp2, Mmp3, Mmp13, Mmp14, Ctsk, Col14a1, Fbn1, Col15a1, Hgf, Fgf7, Igf1]
+  fib_progenitor: [Pi16, Dpp4, Cd34, Ly6a, Dpt]
+
+gse175889:
+  datasets:
+    Fibroblast_sorted:
+      target: Fibroblast
+      samples: { ECM: GSM5350806, PCL: GSM5350807, Saline: GSM5350808 }
+    Macrophage_sorted:
+      target: Macrophage
+      samples: { ECM: GSM5350814, PCL: GSM5350815, Saline: GSM5350816 }
+    CD45_young:
+      target: Macrophage
+      samples: { ECM: GSM5350802, PCL: GSM5350803, Saline: GSM5350804 }
+    CD45_old:
+      target: Macrophage
+      samples: { ECM: GSM5350798, PCL: GSM5350799, Saline: GSM5350800 }
+  fibroblast_6wk:
+    name: Fibroblast_sorted_6wk
+    samples: { ECM: GSM5350810, PCL: GSM5350811, Saline: GSM5350812 }
+  primary:
+    Fibroblast: Fibroblast_sorted
+    Macrophage: Macrophage_sorted
+  # Label Scenarios (ADR-0010): every label-dependent analysis runs under each; figures and headline numbers use
+  # the primary one. audit_rotation is written like the label audit's mapping_ref_to_target: Macrophage_sorted
+  # label -> deposited label of the CD45 library it is paired with (audit-best rotation). cd45_rotated relabels the
+  # CD45 sets by its inverse; sorted_rotated relabels Macrophage_sorted by it. Sensitivity analyses, not corrections.
+  label_scenarios: [as_deposited, cd45_rotated, sorted_rotated]
+  primary_label_scenario: as_deposited
+  audit_rotation: { ECM: PCL, PCL: Saline, Saline: ECM }
+  contrasts:
+    - [PCL, Saline]
+    - [ECM, Saline]
+    - [ECM, PCL]
+
+external_studies:
+  GSE203099:
+    loader: dense_txt
+    counts: GSE203099_raw_counts.txt.gz
+    meta: GSE203099_meta_data.txt.gz
+    conditions: { Control: Control, "Sponge_2 wks": Sponge, "Silk_2 wks": Silk }
+    # Annotation check only (ADR-0009): neither Kim et al. nor later work ranks sponge vs silk by fibrosis, so
+    # Sponge_vs_Silk has no direction on the severity axis, and the thioglycollate Control is not tissue (ADR-0002).
+    contrasts: {}
+  GSE227908:
+    loader: 10x_tar
+    tar: GSE227908_RAW.tar
+    # GEO: GSM7110608 = Standard Murine Implant, 2 weeks; GSM7110610 = Mechanically Stimulated Implant, 2 weeks.
+    # The 4-week pair (GSM7110609 standard, GSM7110611 stimulated) is not used. MechStim is the more fibrotic
+    # implant: the series reports that these forces "drive pathological foreign body response" (Padmanabhan 2023).
+    conditions: { GSM7110608_C: Standard, GSM7110610_M: MechStim }
+    contrasts:
+      Macrophage: [[MechStim, Standard]]
+      Fibroblast: [[MechStim, Standard]]
+
+# Within GSE175889: macrophage genes changed the same way by both implants vs saline. Each library set has its
+# own saline library, so a gene must hold in at least min_library_sets of them (not one shared saline sample).
+implant_vs_saline:
+  cell_type: Macrophage
+  contrasts: [PCL_vs_Saline, ECM_vs_Saline]
+  min_library_sets: 2
+
+cross_study_axes:
+  severity:
+    - [GSE175889, ECM_vs_PCL, -1]
+    - [GSE227908, MechStim_vs_Standard, 1]
+
+# Provenance Audit (ADR-0012): run by scripts/run_provenance.py after run_all.py. It ANNOTATES the Label Scenarios
+# and never selects or reorders them. Paths are relative to data/ (the --data directory); naive GSM CSVs are found
+# in the GSE175889 directory like every other library (exactly one file per GSM).
+provenance:
+  # Cross-Deposit Identity: GSE138027 (Sommerfeld et al. 2019 sorted macrophages, one dense genes x cells CSV for all
+  # three libraries) against Macrophage_sorted. Libraries are split by the numeric cell-name prefix (label-blind);
+  # metas Condition names are only used to report which deposited condition each library carries.
+  gse138027:
+    counts: provenance/GSE138027/GSE138027_counts.csv.gz
+    metas: provenance/GSE138027/GSE138027_metas.csv.gz
+    condition_column: Condition
+    condition_names: { ECM: ECM, Synthetic: PCL, PBS: Saline }
+    # Counts columns are R-mangled ("X1_<16bp>.1"); metas rows are not ("1_<16bp>-1").
+    library_regex: '^X?(\d+)_'
+    barcode_regex: '^X?\d+_([ACGT]+)[.-]\d+$'
+    compare_to: Macrophage_sorted
+  # Macrophage_sorted cell names: "Macrophage_young_1wk_<condition>-<16bp>".
+  gse175889_barcode_regex: '-([ACGT]+)$'
+  soft: provenance/GSE175889_soft/GSE175889_family.soft.gz
+  cherry_table2: provenance/cherry2021/NIHMS1718425-supplement-Supplementary_Table_2.xlsx
+  cherry_table5: provenance/cherry2021/NIHMS1718425-supplement-Supplementary_Table_5.csv
+  # The 8 CD45-enriched libraries, each with the label Table 2 (row: age, condition) and Table 5 (column) give a
+  # library of the GEO deposit's age and condition. Table 5 marks only the 104-week libraries ("Old").
+  cd45_libraries:
+    GSM5350798: { library_set: CD45_old, condition: ECM, table2: { age: 104 wk, condition: ECM }, table5: Ns 1wk ECM Old }
+    GSM5350799: { library_set: CD45_old, condition: PCL, table2: { age: 104 wk, condition: PCL }, table5: Ns 1wk PCL Old }
+    GSM5350800: { library_set: CD45_old, condition: Saline, table2: { age: 104 wk, condition: Saline }, table5: Ns 1wk Saline Old }
+    GSM5350801: { library_set: CD45_old, condition: Naive, table2: { age: 104 wk, condition: Naïve }, table5: Ns 1wk Naive Old }
+    GSM5350802: { library_set: CD45_young, condition: ECM, table2: { age: 6wk, condition: ECM }, table5: Ns 1wk ECM }
+    GSM5350803: { library_set: CD45_young, condition: PCL, table2: { age: 6wk, condition: PCL }, table5: Ns 1wk PCL }
+    GSM5350804: { library_set: CD45_young, condition: Saline, table2: { age: 6wk, condition: Saline }, table5: Ns 1wk Saline }
+    GSM5350805: { library_set: CD45_young, condition: Naive, table2: { age: 6wk, condition: Naïve }, table5: Ns 1wk Naive }
+  table2_harvest: 1wk
+  table2_isolation: CD45 enriched
+  # Naive libraries per library set (GEO SOFT titles *_Naive). CD45 sets: primary Naive Anchor Audit; fibroblast
+  # sets: diagnostic only. Naive cells get the per-cell QC and the frozen marker panels (no re-clustering).
+  naive:
+    CD45_old: GSM5350801
+    CD45_young: GSM5350805
+    Fibroblast_sorted: GSM5350809
+    Fibroblast_sorted_6wk: GSM5350813
+  naive_condition: Naive
+  # Pre-registered biological prior (not a record): the saline-injected library is closest to its set's naive one.
+  naive_expectation: Saline
+  # A naive library with fewer gated cells than this is flagged low_power.
+  min_gated_cells: 50
+  # Same top-variable-gene rule as the six-permutation label audit.
+  top_var_genes: 1000

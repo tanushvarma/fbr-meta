@@ -1,0 +1,7 @@
+reference_set,target_set,mapping_ref_to_target,is_identity,mean_spearman_rho,min_spearman_rho,rank_in_target,label_scenario
+Fibroblast_sorted,Fibroblast_sorted_6wk,"ECM->ECM, PCL->PCL, Saline->Saline",True,0.4473,-0.0132,1,scenario_independent
+Fibroblast_sorted,Fibroblast_sorted_6wk,"ECM->Saline, PCL->PCL, Saline->ECM",False,0.1987,-0.5281,2,scenario_independent
+Fibroblast_sorted,Fibroblast_sorted_6wk,"ECM->PCL, PCL->ECM, Saline->Saline",False,0.1804,-0.4955,3,scenario_independent
+Fibroblast_sorted,Fibroblast_sorted_6wk,"ECM->PCL, PCL->Saline, Saline->ECM",False,0.1078,-0.4825,4,scenario_independent
+Fibroblast_sorted,Fibroblast_sorted_6wk,"ECM->ECM, PCL->Saline, Saline->PCL",False,-0.4154,-0.7503,5,scenario_independent
+Fibroblast_sorted,Fibroblast_sorted_6wk,"ECM->Saline, PCL->ECM, Saline->PCL",False,-0.5913,-0.7503,6,scenario_independent

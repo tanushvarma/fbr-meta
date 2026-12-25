@@ -1,0 +1,14 @@
+data/*
+!data/SHA256SUMS
+results/
+*.h5ad
+.DS_Store
+__pycache__/
+setup_log.txt
+.ruff_cache/
+.pytest_cache/
+*.egg-info/
+release/
+
+# Provenance Audit parse cache (scripts/run_provenance.py)
+/cache/provenance/

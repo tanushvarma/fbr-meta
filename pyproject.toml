@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fbr-meta"
+version = "1.0.0"
+description = "Cross-study single-cell RNA-seq reanalysis of the foreign body response across biomaterial scaffolds."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Tanush Varma" }]
+dependencies = [
+    "anndata>=0.10",
+    "adjustText>=1.2",  # gene-label placement in fbr_meta.figures; 1.1.x fails on NumPy 2 (lock: 1.4.0)
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "pyyaml>=6.0",
+    "scanpy>=1.10",
+    # scanpy 1.11 can't handle the csr_array that pynndescent>=0.7 returns (neighbors on >4,096 cells);
+    # umap-learn 0.6 requires pynndescent>=0.7, so both are held back together.
+    "pynndescent<0.7",
+    "umap-learn<0.6",
+    "scipy>=1.11",
+    "python-igraph>=0.11",
+    "leidenalg>=0.10",
+    "pydeseq2>=0.4.10",  # imported unconditionally by scripts/run_all.py (pseudobulk DE)
+    "openpyxl>=3.1",  # Cherry et al. Supplementary Table 2 (.xlsx), read by scripts/run_provenance.py
+]
+
+[project.optional-dependencies]
+stats = [
+    "decoupler>=1.9,<2",  # 1.9 translates to mouse via HCOP (ADR-0006); 1.8 uses pypath
+    "omnipath>=1.0",
+    "liana>=1.0",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["legacy"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["fbr_meta"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["smoke: end-to-end run of the full pipeline on tiny synthetic inputs (about 30 s)"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/make_figures.py" = ["E501"]
+# Entry points set a private NUMBA_CACHE_DIR before their imports (ADR-0013).
+"scripts/run_all.py" = ["E402"]
+"scripts/run_provenance.py" = ["E402"]
